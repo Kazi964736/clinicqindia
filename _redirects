@@ -1,1 +1,14 @@
-/*  https://clinicq-native.apper.so/:splat  200
+
+/tv                https://clinicq-native.apper.so/tv                302
+/tv/*              https://clinicq-native.apper.so/tv/:splat         302
+/book              https://clinicq-native.apper.so/book              302
+/book/*            https://clinicq-native.apper.so/book/:splat       302
+/q/*               https://clinicq-native.apper.so/q/:splat          302
+/admin             https://clinicq-native.apper.so/admin             302
+/admin/*           https://clinicq-native.apper.so/admin/:splat      302
+/doctor/*          https://clinicq-native.apper.so/doctor/:splat     302
+/receptionist/*    https://clinicq-native.apper.so/receptionist/:splat 302
+/staff             https://clinicq-native.apper.so/staff             302
+/staff/*           https://clinicq-native.apper.so/staff/:splat      302
+/live/*            https://clinicq-native.apper.so/live/:splat       302
+/feedback/*        https://clinicq-native.apper.so/feedback/:splat   302
