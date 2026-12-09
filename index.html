@@ -5,6 +5,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
 <link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" hreflang="bn" href="https://clinicqindia.com/">
+<link rel="alternate" hreflang="en" href="https://clinicqindia.com/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://clinicqindia.com/">
 <meta name="theme-color" content="#0b6b60">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -225,9 +228,15 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
   .nav .btn{padding:9px 13px;font-size:13.5px;white-space:nowrap}
   .lbl-long{display:none}
   .lbl-short{display:inline}
+  .nav{flex-wrap:wrap;row-gap:8px}
+  .nav-links{flex:1 1 0;min-width:0}
+  .lang-switch button{padding:7px 9px}
   .problems,.ways{grid-template-columns:1fr}
   .price-table{font-size:13.5px}
   .price-table th,.price-table td{padding:11px 10px}
+  .price-table td.num{white-space:normal}
+  html[lang=en] .price-table{font-size:12.5px}
+  html[lang=en] .price-table .plan{font-size:14px}
   .wrap{padding:0 18px}
 }
 @media (prefers-reduced-motion: no-preference){
@@ -237,22 +246,27 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
   .fade:nth-child(4){animation-delay:.18s}
   @keyframes fadeUp{to{opacity:1;transform:none}}
 }
+.lang-switch{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--border-strong);border-radius:999px;background:var(--surface)}
+.lang-switch button{border:0;background:transparent;color:var(--dim);font:600 13px/1 var(--font-body);padding:7px 11px;border-radius:999px;cursor:pointer}
+.lang-switch button[aria-pressed="true"]{background:var(--brand);color:var(--bg)}
+.lang-switch button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <div class="logo"><b>ClinicQ</b><span>খাতা নয়, রেকর্ড।</span></div>
+    <div class="logo"><b>ClinicQ</b><span data-en="Not a খাতা — a record.">খাতা নয়, রেকর্ড।</span></div>
     <nav class="nav-links">
-      <a href="#how">কীভাবে কাজ করে</a>
-      <a href="#price">দাম</a>
-      <a href="#faq">প্রশ্ন</a>
-      <a href="#contact">যোগাযোগ</a>
+      <a href="#how" data-en="How it works">কীভাবে কাজ করে</a>
+      <a href="#price" data-en="Pricing">দাম</a>
+      <a href="#faq" data-en="Questions">প্রশ্ন</a>
+      <a href="#contact" data-en="Contact">যোগাযোগ</a>
     </nav>
     <div style="display:flex;gap:10px;align-items:center">
+      <div class="lang-switch" role="group" aria-label="Language / ভাষা"><button type="button" data-lang="bn" aria-pressed="true"><span class="lbl-long">বাংলা</span><span class="lbl-short">বাং</span></button><button type="button" data-lang="en" aria-pressed="false"><span class="lbl-long">English</span><span class="lbl-short">EN</span></button></div>
       <a class="btn ghost" href="https://clinicq-native.apper.so/doctor/login" target="_blank" rel="noopener" style="padding:10px 16px;font-size:14px">Staff login</a>
-      <a class="btn" href="https://wa.me/919647360882" target="_blank" rel="noopener"><span class="lbl-long">হোয়াটসঅ্যাপে কথা বলুন</span><span class="lbl-short">হোয়াটসঅ্যাপ</span></a>
+      <a class="btn" href="https://wa.me/919647360882" target="_blank" rel="noopener"><span class="lbl-long" data-en="Talk on WhatsApp">হোয়াটসঅ্যাপে কথা বলুন</span><span class="lbl-short" data-en="WhatsApp">হোয়াটসঅ্যাপ</span></a>
     </div>
   </div>
 </header>
@@ -261,136 +275,144 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
 
 <div class="wrap hero">
   <div>
-    <div class="eyebrow fade"><i></i> মুর্শিদাবাদে চালু · প্রথম ৭ দিন ফ্রি</div>
-    <h1 class="hero-title fade">খাতা নয়, <em>রেকর্ড।</em></h1>
-    <p class="lede fade">রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে।</p>
+    <div class="eyebrow fade" data-en="&lt;i&gt;&lt;/i&gt; Live in Murshidabad · First 7 days free"><i></i> মুর্শিদাবাদে চালু · প্রথম ৭ দিন ফ্রি</div>
+    <h1 class="hero-title fade" data-en="Not a খাতা, &lt;em&gt;a record.&lt;/em&gt;">খাতা নয়, <em>রেকর্ড।</em></h1>
+    <p class="lede fade" data-en="The patient&#x27;s full history, prescriptions (প্রেসক্রিপশন), the day&#x27;s accounts — and the waiting-room TV calls patients in Bengali.">রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে।</p>
     <div class="hero-actions fade">
-      <a class="btn" href="tel:+919647360882">ফোন করুন · +91 96473 60882</a>
-      <a class="btn ghost" href="#price">দাম দেখুন</a>
+      <a class="btn" href="tel:+919647360882" data-en="Call · +91 96473 60882">ফোন করুন · +91 96473 60882</a>
+      <a class="btn ghost" href="#price" data-en="See prices">দাম দেখুন</a>
     </div>
     <div class="trust">
-      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> রোগীর কোনো অ্যাপ লাগে না</span>
-      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> কার্ড বা অগ্রিম লাগে না</span>
-      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> কোনো লক-ইন নেই</span>
+      <span data-en="&lt;svg width=&quot;15&quot; height=&quot;15&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot;&gt;&lt;path d=&quot;M20 6L9 17l-5-5&quot;/&gt;&lt;/svg&gt; Patients need no app"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> রোগীর কোনো অ্যাপ লাগে না</span>
+      <span data-en="&lt;svg width=&quot;15&quot; height=&quot;15&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot;&gt;&lt;path d=&quot;M20 6L9 17l-5-5&quot;/&gt;&lt;/svg&gt; No card or advance payment"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> কার্ড বা অগ্রিম লাগে না</span>
+      <span data-en="&lt;svg width=&quot;15&quot; height=&quot;15&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot;&gt;&lt;path d=&quot;M20 6L9 17l-5-5&quot;/&gt;&lt;/svg&gt; No lock-in"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> কোনো লক-ইন নেই</span>
     </div>
   </div>
 
   <aside class="snap fade">
-    <span class="mono">দাম</span>
+    <span class="mono" data-en="Price">দাম</span>
     <div class="snap-row">
-      <div><b>₹599/মাস</b><small>ফাউন্ডিং · প্রথম ১০টি ক্লিনিক, ৩ মাস</small></div>
+      <div data-en="&lt;b&gt;₹599/month&lt;/b&gt;&lt;small&gt;Founding · first 10 clinics, 3 months&lt;/small&gt;"><b>₹599/মাস</b><small>ফাউন্ডিং · প্রথম ১০টি ক্লিনিক, ৩ মাস</small></div>
     </div>
     <div class="snap-row">
-      <div><b>₹999/মাস</b><small>বেসিক · একজন ডাক্তার, একটি চেম্বার · হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</small></div>
+      <div data-en="&lt;b&gt;₹999/month&lt;/b&gt;&lt;small&gt;Basic · one doctor, one chamber · prescriptions and reminders on WhatsApp&lt;/small&gt;"><b>₹999/মাস</b><small>বেসিক · একজন ডাক্তার, একটি চেম্বার · হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</small></div>
     </div>
     <div class="snap-row">
-      <div><b>₹1,999/মাস</b><small>প্রো · একজন ডাক্তার, ৩টি চেম্বার · হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</small></div>
+      <div data-en="&lt;b&gt;₹1,999/month&lt;/b&gt;&lt;small&gt;Pro · one doctor, 3 chambers · prescriptions and reminders on WhatsApp&lt;/small&gt;"><b>₹1,999/মাস</b><small>প্রো · একজন ডাক্তার, ৩টি চেম্বার · হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</small></div>
     </div>
     <div class="snap-row">
-      <div><b>₹2,999/মাস</b><small>পলি-ক্লিনিক · ৫ জন ডাক্তার · হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</small></div>
+      <div data-en="&lt;b&gt;₹2,999/month&lt;/b&gt;&lt;small&gt;Polyclinic · 5 doctors · prescriptions and reminders on WhatsApp&lt;/small&gt;"><b>₹2,999/মাস</b><small>পলি-ক্লিনিক · ৫ জন ডাক্তার · হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</small></div>
     </div>
     <div class="snap-row">
-      <div><b>+₹2,999</b><small>সেটআপ (একবার) · কম্পাউন্ডারের ট্রেনিং, QR স্ট্যান্ড, পোস্টার, টিভি সেটআপ, হোয়াটসঅ্যাপ অটো-রিপ্লাই · প্রথম ৩টি ক্লিনিকে ₹999</small></div>
+      <div data-en="&lt;b&gt;+₹2,999&lt;/b&gt;&lt;small&gt;Setup (one time) · compounder (কম্পাউন্ডার) training, QR stand, posters, TV setup, WhatsApp auto-reply · ₹999 for the first 3 clinics&lt;/small&gt;"><b>+₹2,999</b><small>সেটআপ (একবার) · কম্পাউন্ডারের ট্রেনিং, QR স্ট্যান্ড, পোস্টার, টিভি সেটআপ, হোয়াটসঅ্যাপ অটো-রিপ্লাই · প্রথম ৩টি ক্লিনিকে ₹999</small></div>
     </div>
-    <div class="snap-note">সব দামের উপর ১৮% GST আলাদা। বছরে একসাথে দিলে ১০ মাসের দামে ১২ মাস।</div>
+    <div class="snap-note" data-en="18% GST is charged separately on all prices. Pay for a year at once: 12 months for the price of 10.">সব দামের উপর ১৮% GST আলাদা। বছরে একসাথে দিলে ১০ মাসের দামে ১২ মাস।</div>
   </aside>
 </div>
 
 <section class="wrap">
   <div class="sec-head">
-    <h2>রোজকার সমস্যা</h2>
+    <h2 data-en="Everyday problems">রোজকার সমস্যা</h2>
     <span class="mono">The daily problem</span>
   </div>
   <div class="problems">
-    <div class="problem fade">পুরনো রোগী এলে গতবারের প্রেসক্রিপশন খুঁজে পাওয়া যায় না</div>
-    <div class="problem fade">রোগীর হিস্ট্রি কাগজের খাতায় — একটা ভিজে গেলে, হারিয়ে গেলে সব শেষ</div>
-    <div class="problem fade">দিনের শেষে কত টাকা এল, ক্যাশ আর UPI মেলে না</div>
-    <div class="problem fade">ওয়েটিং রুমে কে আগে কে পরে — কম্পাউন্ডারকে সারাদিন একই প্রশ্নের উত্তর দিতে হয়</div>
+    <div class="problem fade" data-en="When an old patient comes back, last time&#x27;s prescription can&#x27;t be found">পুরনো রোগী এলে গতবারের প্রেসক্রিপশন খুঁজে পাওয়া যায় না</div>
+    <div class="problem fade" data-en="Patient history is in a paper খাতা — if one gets wet or lost, it is all gone">রোগীর হিস্ট্রি কাগজের খাতায় — একটা ভিজে গেলে, হারিয়ে গেলে সব শেষ</div>
+    <div class="problem fade" data-en="At the end of the day, how much came in? Cash and UPI don&#x27;t match">দিনের শেষে কত টাকা এল, ক্যাশ আর UPI মেলে না</div>
+    <div class="problem fade" data-en="Who is next in the waiting room — the compounder (কম্পাউন্ডার) answers the same question all day">ওয়েটিং রুমে কে আগে কে পরে — কম্পাউন্ডারকে সারাদিন একই প্রশ্নের উত্তর দিতে হয়</div>
   </div>
 </section>
 
 <section class="wrap">
   <div class="sec-head">
-    <h2>ক্লিনিক কী পায়</h2>
+    <h2 data-en="What the clinic gets">ক্লিনিক কী পায়</h2>
     <span class="mono">What the clinic gets</span>
   </div>
   <div class="gets">
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>রোগীর পুরো হিস্ট্রি — নাম লিখলেই আগের সব ভিজিট, সমস্যা আর ওষুধ</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>প্রেসক্রিপশন — লিখে প্রিন্ট, আর এক ট্যাপে রোগীর হোয়াটসঅ্যাপে</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>দিনের হিসাব — কত রোগী, কত ক্যাশ, কত UPI</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>ফলো-আপ — কবে আসতে হবে, এক ট্যাপে মনে করানো</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>ওয়েটিং রুমের টিভি — বাংলায় টোকেন ডাকে, দূর থেকেও শোনা যায়</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>রোগী বাড়ি থেকে টোকেন নেন, ফোনে লাইভ দেখেন</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>সহজ মোড — কম্পাউন্ডার দু'টো বোতামেই শিখে যান</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>বাংলা, হিন্দি, ইংরেজি — যেকোনো অ্যান্ড্রয়েড ফোনে</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span><b>পলি-ক্লিনিক:</b> এক চেম্বারে ৫ জন ডাক্তার পর্যন্ত — প্রত্যেকের আলাদা টোকেন নম্বর, একটাই টিভি স্ক্রিন</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>রোগীর তথ্য নিরাপদ — শুধু আপনার ক্লিনিকের, বিক্রি হয় না</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="The patient&#x27;s full history — type the name and see every past visit, problem and medicine">রোগীর পুরো হিস্ট্রি — নাম লিখলেই আগের সব ভিজিট, সমস্যা আর ওষুধ</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Prescription (প্রেসক্রিপশন) — write and print it, and send it to the patient&#x27;s WhatsApp in one tap">প্রেসক্রিপশন — লিখে প্রিন্ট, আর এক ট্যাপে রোগীর হোয়াটসঅ্যাপে</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="The day&#x27;s accounts — how many patients, how much cash, how much UPI">দিনের হিসাব — কত রোগী, কত ক্যাশ, কত UPI</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Follow-up — when to come back, a reminder in one tap">ফলো-আপ — কবে আসতে হবে, এক ট্যাপে মনে করানো</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Waiting-room TV — calls the token (টোকেন) in Bengali, heard even from far away">ওয়েটিং রুমের টিভি — বাংলায় টোকেন ডাকে, দূর থেকেও শোনা যায়</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Patients take a token from home and watch the line live on their phone">রোগী বাড়ি থেকে টোকেন নেন, ফোনে লাইভ দেখেন</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Simple mode — the compounder learns it with just two buttons">সহজ মোড — কম্পাউন্ডার দু'টো বোতামেই শিখে যান</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Bengali, Hindi, English — on any Android phone">বাংলা, হিন্দি, ইংরেজি — যেকোনো অ্যান্ড্রয়েড ফোনে</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="&lt;b&gt;Polyclinic:&lt;/b&gt; up to 5 doctors in one chamber — each with their own token numbers, one TV screen"><b>পলি-ক্লিনিক:</b> এক চেম্বারে ৫ জন ডাক্তার পর্যন্ত — প্রত্যেকের আলাদা টোকেন নম্বর, একটাই টিভি স্ক্রিন</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Patient data is safe — it belongs only to your clinic and is never sold">রোগীর তথ্য নিরাপদ — শুধু আপনার ক্লিনিকের, বিক্রি হয় না</span></div>
   </div>
 </section>
 
 <section class="wrap" id="how">
   <div class="sec-head">
-    <h2>রোগী কীভাবে টোকেন নেন</h2>
+    <h2 data-en="How patients take a token (টোকেন)">রোগী কীভাবে টোকেন নেন</h2>
     <span class="mono">Three ways in</span>
   </div>
   <div class="ways">
-    <div class="way fade"><span class="num">01</span><h3>QR স্ক্যান করে</h3><p>QR স্ক্যান করে নিজেই টোকেন নিন — কোনো অ্যাপ লাগবে না।</p></div>
-    <div class="way fade"><span class="num">02</span><h3>ক্লিনিকে এসে</h3><p>ক্লিনিকে এসে টোকেন নিন।</p></div>
-    <div class="way fade"><span class="num">03</span><h3>ফোন বা হোয়াটসঅ্যাপে</h3><p>ফোনে বা হোয়াটসঅ্যাপে জানান — টোকেনের লিংক পাঠিয়ে দেওয়া হবে।</p></div>
+    <div class="way fade"><span class="num">01</span><h3 data-en="By scanning the QR">QR স্ক্যান করে</h3><p data-en="Scan the QR and take the token yourself — no app needed.">QR স্ক্যান করে নিজেই টোকেন নিন — কোনো অ্যাপ লাগবে না।</p></div>
+    <div class="way fade"><span class="num">02</span><h3 data-en="At the clinic">ক্লিনিকে এসে</h3><p data-en="Come to the clinic and take a token.">ক্লিনিকে এসে টোকেন নিন।</p></div>
+    <div class="way fade"><span class="num">03</span><h3 data-en="By phone or WhatsApp">ফোন বা হোয়াটসঅ্যাপে</h3><p data-en="Let us know by phone or WhatsApp — the token link will be sent to you.">ফোনে বা হোয়াটসঅ্যাপে জানান — টোকেনের লিংক পাঠিয়ে দেওয়া হবে।</p></div>
   </div>
 </section>
 
 <section class="wrap">
   <div class="adband">
-    <p><b>টিভি থেকে আয়।</b> ওয়েটিং রুমের টিভি শুধু টোকেন দেখায় না। চাইলে কাছের দোকান বা প্রতিষ্ঠানের বিজ্ঞাপনও চলতে পারে — ওষুধের দোকানের কখনো নয়। বিস্তারিত জানতে ফোন করুন। বিজ্ঞাপন ডিফল্টে বন্ধ।</p>
+    <p data-en="&lt;b&gt;Income from the TV.&lt;/b&gt; The waiting-room TV doesn&#x27;t only show tokens. If you wish, ads for nearby shops or businesses can also run — never for medicine shops. Call for details. Ads are off by default."><b>টিভি থেকে আয়।</b> ওয়েটিং রুমের টিভি শুধু টোকেন দেখায় না। চাইলে কাছের দোকান বা প্রতিষ্ঠানের বিজ্ঞাপনও চলতে পারে — ওষুধের দোকানের কখনো নয়। বিস্তারিত জানতে ফোন করুন। বিজ্ঞাপন ডিফল্টে বন্ধ।</p>
   </div>
 </section>
 
 <section class="wrap" id="price">
   <div class="sec-head">
-    <h2>দাম</h2>
+    <h2 data-en="Pricing">দাম</h2>
     <span class="mono">Pricing · ex-GST</span>
   </div>
-  <p style="max-width:70ch;color:var(--dim);margin:0 0 18px">আপনার চেম্বার কেমন — এক ডাক্তারের একটা ঘর, এক ডাক্তারের তিন জায়গা, নাকি এক ক্লিনিকে একসাথে কয়েকজন ডাক্তার? তিনটার জন্য তিনটে আলাদা প্ল্যান।</p>
+  <p style="max-width:70ch;color:var(--dim);margin:0 0 18px" data-en="What is your chamber like — one doctor in one room, one doctor in three places, or several doctors together in one clinic? Three separate plans for the three.">আপনার চেম্বার কেমন — এক ডাক্তারের একটা ঘর, এক ডাক্তারের তিন জায়গা, নাকি এক ক্লিনিকে একসাথে কয়েকজন ডাক্তার? তিনটার জন্য তিনটে আলাদা প্ল্যান।</p>
   <table class="price-table">
     <thead>
-      <tr><th>প্ল্যান</th><th>কী থাকে</th><th>GST ছাড়া</th><th>GST সহ (১৮%)</th></tr>
+      <tr><th data-en="Plan">প্ল্যান</th><th data-en="What&#x27;s included">কী থাকে</th><th data-en="Without GST">GST ছাড়া</th><th data-en="With GST (18%)">GST সহ (১৮%)</th></tr>
     </thead>
     <tbody>
       <tr class="hot">
-        <td class="plan">ফাউন্ডিং অফার<small>প্রথম ১০টি ক্লিনিক, ৩ মাস</small></td>
-        <td>বেসিকের সবকিছু · সেটআপ ₹2,999 · মাসে ₹599 + GST</td>
-        <td class="num">₹599 /মাস</td>
+        <td class="plan" data-en="Founding offer&lt;small&gt;First 10 clinics, 3 months&lt;/small&gt;">ফাউন্ডিং অফার<small>প্রথম ১০টি ক্লিনিক, ৩ মাস</small></td>
+        <td data-en="Everything in Basic · setup ₹2,999 · ₹599 a month + GST">বেসিকের সবকিছু · সেটআপ ₹2,999 · মাসে ₹599 + GST</td>
+        <td class="num" data-en="₹599 /month">₹599 /মাস</td>
         <td class="num">₹707</td>
       </tr>
       <tr>
-        <td class="plan">বেসিক<small>একজন ডাক্তার, একটি চেম্বার</small></td>
-        <td>টোকেন কিউ, ওয়েটিং রুমের টিভি স্ক্রিন, ফলো-আপ রিমাইন্ডার, প্রেসক্রিপশন, <b>হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</b></td>
-        <td class="num">₹999 /মাস</td>
+        <td class="plan" data-en="Basic&lt;small&gt;One doctor, one chamber&lt;/small&gt;">বেসিক<small>একজন ডাক্তার, একটি চেম্বার</small></td>
+        <td data-en="Token (টোকেন) queue, waiting-room TV screen, follow-up reminders, prescription, &lt;b&gt;prescriptions and reminders on WhatsApp&lt;/b&gt;">টোকেন কিউ, ওয়েটিং রুমের টিভি স্ক্রিন, ফলো-আপ রিমাইন্ডার, প্রেসক্রিপশন, <b>হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</b></td>
+        <td class="num" data-en="₹999 /month">₹999 /মাস</td>
         <td class="num">₹1,179</td>
       </tr>
       <tr>
-        <td class="plan">প্রো<small>একজন ডাক্তার, ৩টি চেম্বার</small></td>
-        <td>একটাই লাইন, তিন জায়গা থেকে · পুরো হিসাব · <b>হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</b></td>
-        <td class="num">₹1,999 /মাস</td>
+        <td class="plan" data-en="Pro&lt;small&gt;One doctor, 3 chambers&lt;/small&gt;">প্রো<small>একজন ডাক্তার, ৩টি চেম্বার</small></td>
+        <td data-en="One line, from three places · full accounts · &lt;b&gt;prescriptions and reminders on WhatsApp&lt;/b&gt;">একটাই লাইন, তিন জায়গা থেকে · পুরো হিসাব · <b>হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</b></td>
+        <td class="num" data-en="₹1,999 /month">₹1,999 /মাস</td>
         <td class="num">₹2,359</td>
       </tr>
       <tr>
-        <td class="plan">পলি-ক্লিনিক<small>একটি ক্লিনিকে ৫ জন ডাক্তার পর্যন্ত</small></td>
-        <td>একটাই কিউ, একটাই টিভি স্ক্রিন, সব ডাক্তারের আলাদা টোকেন নম্বর · <b>হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</b></td>
-        <td class="num">₹2,999 /মাস</td>
+        <td class="plan" data-en="Polyclinic&lt;small&gt;Up to 5 doctors in one clinic&lt;/small&gt;">পলি-ক্লিনিক<small>একটি ক্লিনিকে ৫ জন ডাক্তার পর্যন্ত</small></td>
+        <td data-en="One queue, one TV screen, separate token numbers for every doctor · &lt;b&gt;prescriptions and reminders on WhatsApp&lt;/b&gt;">একটাই কিউ, একটাই টিভি স্ক্রিন, সব ডাক্তারের আলাদা টোকেন নম্বর · <b>হোয়াটসঅ্যাপে প্রেসক্রিপশন ও রিমাইন্ডার</b></td>
+        <td class="num" data-en="₹2,999 /month">₹2,999 /মাস</td>
         <td class="num">₹3,539</td>
       </tr>
       <tr>
-        <td class="plan">বাৎসরিক (বেসিক)<small>১০ মাসের দামে ১২ মাস</small></td>
-        <td>একবারে এক বছরের পেমেন্ট</td>
-        <td class="num">₹9,990 /বছর</td>
+        <td class="plan" data-en="Yearly (Basic)&lt;small&gt;12 months for the price of 10&lt;/small&gt;">বাৎসরিক (বেসিক)<small>১০ মাসের দামে ১২ মাস</small></td>
+        <td data-en="One payment for the whole year">একবারে এক বছরের পেমেন্ট</td>
+        <td class="num" data-en="₹9,990 /year">₹9,990 /বছর</td>
         <td class="num">₹11,789</td>
       </tr>
     </tbody>
   </table>
   <div class="price-note">
-    <span style="flex-basis:100%"><b>সেটআপ ₹2,999 (একবার):</b><br>
+    <span style="flex-basis:100%" data-en="&lt;b&gt;Setup ₹2,999 (one time):&lt;/b&gt;&lt;br&gt;
+      • Compounder (কম্পাউন্ডার) training&lt;br&gt;
+      • QR stand&lt;br&gt;
+      • Posters and leaflets&lt;br&gt;
+      • TV setup&lt;br&gt;
+      • WhatsApp auto-reply setup (token link)&lt;br&gt;
+      • ₹999 for the first 3 clinics&lt;br&gt;
+      &lt;b&gt;7 days of support — setup day, visits on the next two days, a phone call on day five. Follow-up every day in the first week.&lt;/b&gt;&lt;br&gt;
+      If the TV has no browser, a separate box is needed. If you buy it, setup is ₹999. Or we will bring one — the box costs extra, ₹2,500."><b>সেটআপ ₹2,999 (একবার):</b><br>
       • কম্পাউন্ডার ট্রেনিং<br>
       • QR স্ট্যান্ড<br>
       • পোস্টার ও লিফলেট<br>
@@ -399,118 +421,118 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
       • প্রথম ৩টি ক্লিনিকে ₹999<br>
       <b>৭ দিনের সাপোর্ট — সেটআপের দিন, পরের দুই দিনে ভিজিট, পাঁচ নম্বর দিনে ফোন। প্রথম সপ্তাহে প্রতিদিন ফলো-আপ।</b><br>
       টিভিতে ব্রাউজার না থাকলে আলাদা বক্স লাগবে। আপনি কিনে দিলে সেটআপ ₹৯৯৯। অথবা আমরা এনে দেব — বক্সের দাম আলাদা, ₹২,৫০০।</span>
-    <span><b>৭ দিনের ফ্রি ট্রায়াল</b> আগে — কার্ড বা অগ্রিম লাগে না। তারপর ফাউন্ডিং অফার ₹599 তিন মাস, বা বেসিক ₹999।</span>
-    <span>মাসিক প্ল্যান, কোনো লক-ইন নেই।</span>
-    <span>GSTIN থাকলে ১৮% GST ইনপুট ক্রেডিট হিসেবে ফেরত পাওয়া যায়।</span>
+    <span data-en="&lt;b&gt;7-day free trial&lt;/b&gt; first — no card or advance payment. Then the founding offer, ₹599 for three months, or Basic at ₹999."><b>৭ দিনের ফ্রি ট্রায়াল</b> আগে — কার্ড বা অগ্রিম লাগে না। তারপর ফাউন্ডিং অফার ₹599 তিন মাস, বা বেসিক ₹999।</span>
+    <span data-en="Monthly plan, no lock-in.">মাসিক প্ল্যান, কোনো লক-ইন নেই।</span>
+    <span data-en="With a GSTIN, the 18% GST comes back as input credit.">GSTIN থাকলে ১৮% GST ইনপুট ক্রেডিট হিসেবে ফেরত পাওয়া যায়।</span>
   </div>
 </section>
 
 <section class="wrap" id="faq">
   <div class="sec-head">
-    <h2>সাধারণ প্রশ্ন</h2>
+    <h2 data-en="Common questions">সাধারণ প্রশ্ন</h2>
     <span class="mono">FAQ</span>
   </div>
-  <details><summary>রোগীকে অ্যাপ নামাতে হবে?</summary><p>না। QR স্ক্যান করলেই ব্রাউজারে টোকেন খুলে যায়। শুধু নাম আর মোবাইল নম্বর লাগে, বাকিটা ঐচ্ছিক।</p></details>
-  <details><summary>কোন ফোনে চলে?</summary><p>যেকোনো অ্যান্ড্রয়েড ফোনে। আলাদা ট্যাবলেট কেনার দরকার নেই — ক্লিনিকের নিজের টিভিতেই টোকেন স্ক্রিন চলবে।</p></details>
-  <details><summary>আমার টিভি স্মার্ট না হলে?</summary><p>সমস্যা নেই। দুটো রাস্তা — আপনি একটা ফায়ার স্টিক বা ছোট বক্স কিনে দিলে সেটআপ ₹৯৯৯-এ করে দিই। অথবা আমরাই এনে দিই, তখন বক্সের দাম আলাদা ₹২,৫০০, আর সেটআপ ₹২,৯৯৯।</p></details>
-  <details><summary>৭ দিন ফ্রি কীভাবে কাজ করে?</summary><p>সেটআপ করে দিই, সাত দিন কোনো টাকা লাগে না, কার্ডও লাগে না। ছয় নম্বর দিনে দেখানো হয় সপ্তাহের রিপোর্ট, তারপর UPI AutoPay চালু হয়।</p></details>
-  <details><summary>বন্ধ করতে চাইলে?</summary><p>মাসিক প্ল্যান, কোনো লক-ইন নেই। যে মাসের দাম দেওয়া হয়েছে সেই মাস শেষে বন্ধ হয়ে যাবে।</p></details>
+  <details><summary data-en="Does the patient have to install an app?">রোগীকে অ্যাপ নামাতে হবে?</summary><p data-en="No. Scanning the QR opens the token in the browser. Only a name and mobile number are needed; the rest is optional.">না। QR স্ক্যান করলেই ব্রাউজারে টোকেন খুলে যায়। শুধু নাম আর মোবাইল নম্বর লাগে, বাকিটা ঐচ্ছিক।</p></details>
+  <details><summary data-en="Which phones does it run on?">কোন ফোনে চলে?</summary><p data-en="Any Android phone. No need to buy a separate tablet — the token screen runs on the clinic&#x27;s own TV.">যেকোনো অ্যান্ড্রয়েড ফোনে। আলাদা ট্যাবলেট কেনার দরকার নেই — ক্লিনিকের নিজের টিভিতেই টোকেন স্ক্রিন চলবে।</p></details>
+  <details><summary data-en="What if my TV is not smart?">আমার টিভি স্মার্ট না হলে?</summary><p data-en="No problem. Two ways — if you buy a Fire Stick or a small box, we do the setup for ₹999. Or we bring one ourselves; then the box costs extra, ₹2,500, and setup is ₹2,999.">সমস্যা নেই। দুটো রাস্তা — আপনি একটা ফায়ার স্টিক বা ছোট বক্স কিনে দিলে সেটআপ ₹৯৯৯-এ করে দিই। অথবা আমরাই এনে দিই, তখন বক্সের দাম আলাদা ₹২,৫০০, আর সেটআপ ₹২,৯৯৯।</p></details>
+  <details><summary data-en="How do the 7 free days work?">৭ দিন ফ্রি কীভাবে কাজ করে?</summary><p data-en="We do the setup; for seven days nothing is charged, and no card is needed. On day six you are shown the week&#x27;s report, then UPI AutoPay starts.">সেটআপ করে দিই, সাত দিন কোনো টাকা লাগে না, কার্ডও লাগে না। ছয় নম্বর দিনে দেখানো হয় সপ্তাহের রিপোর্ট, তারপর UPI AutoPay চালু হয়।</p></details>
+  <details><summary data-en="What if I want to stop?">বন্ধ করতে চাইলে?</summary><p data-en="Monthly plan, no lock-in. It stops at the end of the month that has been paid for.">মাসিক প্ল্যান, কোনো লক-ইন নেই। যে মাসের দাম দেওয়া হয়েছে সেই মাস শেষে বন্ধ হয়ে যাবে।</p></details>
 </section>
 
 <section class="wrap" id="contact">
   <div class="sec-head">
-    <h2>যোগাযোগ</h2>
+    <h2 data-en="Contact">যোগাযোগ</h2>
     <span class="mono">Contact</span>
   </div>
   <div class="contact">
     <div class="contact-card">
-      <h3>কাল থেকেই খাতার বদলে রেকর্ড?</h3>
-      <p>সেটআপ আমরাই করে দেব। পশ্চিমবঙ্গের যেকোনো জেলায় চেম্বার চালু করে দিতে পারি।</p>
-      <a class="btn" href="https://wa.me/919647360882" target="_blank" rel="noopener">হোয়াটসঅ্যাপে লিখুন</a>
+      <h3 data-en="Records instead of the খাতা, from tomorrow?">কাল থেকেই খাতার বদলে রেকর্ড?</h3>
+      <p data-en="We do the setup ourselves. We can get your chamber running in any district of West Bengal.">সেটআপ আমরাই করে দেব। পশ্চিমবঙ্গের যেকোনো জেলায় চেম্বার চালু করে দিতে পারি।</p>
+      <a class="btn" href="https://wa.me/919647360882" target="_blank" rel="noopener" data-en="Write on WhatsApp">হোয়াটসঅ্যাপে লিখুন</a>
       <div class="contact-lines">
         <div class="contact-line">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
-          <div><b>+91 96473 60882</b><small>ফোন ও হোয়াটসঅ্যাপ</small></div>
+          <div data-en="&lt;b&gt;+91 96473 60882&lt;/b&gt;&lt;small&gt;Phone and WhatsApp&lt;/small&gt;"><b>+91 96473 60882</b><small>ফোন ও হোয়াটসঅ্যাপ</small></div>
         </div>
         <div class="contact-line">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
-          <div><b>hello@clinicqindia.com</b><small>সাধারণ যোগাযোগ</small></div>
+          <div data-en="&lt;b&gt;hello@clinicqindia.com&lt;/b&gt;&lt;small&gt;General enquiries&lt;/small&gt;"><b>hello@clinicqindia.com</b><small>সাধারণ যোগাযোগ</small></div>
         </div>
         <div class="contact-line">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
-          <div><b>billing@clinicqindia.com</b><small>বিল, ইনভয়েস ও GST</small></div>
+          <div data-en="&lt;b&gt;billing@clinicqindia.com&lt;/b&gt;&lt;small&gt;Bills, invoices and GST&lt;/small&gt;"><b>billing@clinicqindia.com</b><small>বিল, ইনভয়েস ও GST</small></div>
         </div>
         <div class="contact-line">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
-          <div><b>GSTIN 19AQNPA1807A1ZD</b><small>Kazi Parvez Anjum, prop. ClinicQ · ইনপুট ক্রেডিট পাওয়া যায়</small></div>
+          <div data-en="&lt;b&gt;GSTIN 19AQNPA1807A1ZD&lt;/b&gt;&lt;small&gt;Kazi Parvez Anjum, prop. ClinicQ · input credit available&lt;/small&gt;"><b>GSTIN 19AQNPA1807A1ZD</b><small>Kazi Parvez Anjum, prop. ClinicQ · ইনপুট ক্রেডিট পাওয়া যায়</small></div>
         </div>
         <div class="contact-line">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          <div><b>মোহাম্মদপুর, মুর্শিদাবাদ</b><small>পশ্চিমবঙ্গ ৭৪২১২১</small></div>
+          <div data-en="&lt;b&gt;Mohammadpur, Murshidabad&lt;/b&gt;&lt;small&gt;West Bengal 742121&lt;/small&gt;"><b>মোহাম্মদপুর, মুর্শিদাবাদ</b><small>পশ্চিমবঙ্গ ৭৪২১২১</small></div>
         </div>
       </div>
     </div>
     <div class="contact-card">
-      <h3>সেটআপে কী কী লাগে</h3>
-      <p>চেম্বারে চালু করতে যা দরকার, তার পুরোটা আমরাই করি।</p>
-      <p style="margin-bottom:6px"><b>সেটআপ ₹2,999 (একবার):</b></p>
+      <h3 data-en="What setup includes">সেটআপে কী কী লাগে</h3>
+      <p data-en="Everything needed to get your chamber running, we do all of it ourselves.">চেম্বারে চালু করতে যা দরকার, তার পুরোটা আমরাই করি।</p>
+      <p style="margin-bottom:6px" data-en="&lt;b&gt;Setup ₹2,999 (one time):&lt;/b&gt;"><b>সেটআপ ₹2,999 (একবার):</b></p>
       <div class="gets" style="grid-template-columns:1fr">
-        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>কম্পাউন্ডার ট্রেনিং</span></div>
-        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>QR স্ট্যান্ড</span></div>
-        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>পোস্টার ও লিফলেট</span></div>
-        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>টিভি সেটআপ</span></div>
-        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>হোয়াটসঅ্যাপ অটো-রিপ্লাই সেটআপ (টোকেনের লিংক)</span></div>
-        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span>প্রথম ৩টি ক্লিনিকে ₹999</span></div>
+        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Compounder (কম্পাউন্ডার) training">কম্পাউন্ডার ট্রেনিং</span></div>
+        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="QR stand">QR স্ট্যান্ড</span></div>
+        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Posters and leaflets">পোস্টার ও লিফলেট</span></div>
+        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="TV setup">টিভি সেটআপ</span></div>
+        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="WhatsApp auto-reply setup (token link)">হোয়াটসঅ্যাপ অটো-রিপ্লাই সেটআপ (টোকেনের লিংক)</span></div>
+        <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="₹999 for the first 3 clinics">প্রথম ৩টি ক্লিনিকে ₹999</span></div>
       </div>
-      <p style="margin-top:12px;margin-bottom:6px"><b>৭ দিনের সাপোর্ট — সেটআপের দিন, পরের দুই দিনে ভিজিট, পাঁচ নম্বর দিনে ফোন। প্রথম সপ্তাহে প্রতিদিন ফলো-আপ।</b></p>
-      <p style="margin-bottom:0">টিভিতে ব্রাউজার না থাকলে আলাদা বক্স লাগবে। আপনি কিনে দিলে সেটআপ ₹৯৯৯। অথবা আমরা এনে দেব — বক্সের দাম আলাদা, ₹২,৫০০।</p>
+      <p style="margin-top:12px;margin-bottom:6px" data-en="&lt;b&gt;7 days of support — setup day, visits on the next two days, a phone call on day five. Follow-up every day in the first week.&lt;/b&gt;"><b>৭ দিনের সাপোর্ট — সেটআপের দিন, পরের দুই দিনে ভিজিট, পাঁচ নম্বর দিনে ফোন। প্রথম সপ্তাহে প্রতিদিন ফলো-আপ।</b></p>
+      <p style="margin-bottom:0" data-en="If the TV has no browser, a separate box is needed. If you buy it, setup is ₹999. Or we will bring one — the box costs extra, ₹2,500.">টিভিতে ব্রাউজার না থাকলে আলাদা বক্স লাগবে। আপনি কিনে দিলে সেটআপ ₹৯৯৯। অথবা আমরা এনে দেব — বক্সের দাম আলাদা, ₹২,৫০০।</p>
     </div>
   </div>
 </section>
 
 <section class="wrap" id="policies">
   <div class="sec-head">
-    <h2>শর্তাবলী ও নীতি</h2>
+    <h2 data-en="Terms and policies">শর্তাবলী ও নীতি</h2>
     <span class="mono">Terms · Privacy · Refunds</span>
   </div>
 
   <div class="policy" id="terms">
-    <span class="updated">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
-    <h3>ব্যবহারের শর্তাবলী</h3>
-    <p>ClinicQ একটি টোকেন ও লাইভ লাইন ব্যবস্থাপনা সেবা, যা Kazi Parvez Anjum (prop. ClinicQ) পরিচালনা করেন — মোহাম্মদপুর, মুর্শিদাবাদ থেকে। এই সেবা দুই ধরনের ব্যবহারকারীর জন্য — ক্লিনিক (ডাক্তার, রিসেপশন ও স্টাফ) এবং রোগী, যিনি QR বা লিঙ্কে টোকেন নেন।</p>
+    <span class="updated" data-en="Last updated · 4 December 2026">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
+    <h3 data-en="Terms of use">ব্যবহারের শর্তাবলী</h3>
+    <p data-en="ClinicQ is a token (টোকেন) and live-line management service run by Kazi Parvez Anjum (prop. ClinicQ) from Mohammadpur, Murshidabad. The service is for two kinds of users — clinics (doctors, reception and staff) and patients, who take a token through a QR code or a link.">ClinicQ একটি টোকেন ও লাইভ লাইন ব্যবস্থাপনা সেবা, যা Kazi Parvez Anjum (prop. ClinicQ) পরিচালনা করেন — মোহাম্মদপুর, মুর্শিদাবাদ থেকে। এই সেবা দুই ধরনের ব্যবহারকারীর জন্য — ক্লিনিক (ডাক্তার, রিসেপশন ও স্টাফ) এবং রোগী, যিনি QR বা লিঙ্কে টোকেন নেন।</p>
     <ul>
-      <li>ClinicQ চিকিৎসা সেবা দেয় না, কোনো পরামর্শ দেয় না, এবং ডাক্তারবাবুর ক্লিনিক্যাল সিদ্ধান্তের বিকল্প নয়।</li>
-      <li>ক্লিনিক অ্যাকাউন্ট খুললে ক্লিনিক নিজের লগইন ও পাসওয়ার্ড সুরক্ষিত রাখবেন। ক্লিনিকের হয়ে তৈরি রোগীর তথ্যের দায়িত্ব ক্লিনিকের।</li>
-      <li>সাবস্ক্রিপশন মাসিক। পরিশোধ না হলে সেবা পরের চক্রে বন্ধ হতে পারে। রোগীর চলতি লাইন কখনো বন্ধ করা হয় না।</li>
-      <li>সেবার ব্যবহারে কোনো বেআইনি কাজ, ভুয়া টোকেন বা অন্য রোগীর তথ্য দেখা নিষিদ্ধ।</li>
-      <li>ClinicQ আগাম নোটিশ দিয়ে সেবার ফিচার বা দাম বদলাতে পারে। চলতি মাসের জন্য আগের দামই প্রযোজ্য।</li>
+      <li data-en="ClinicQ does not provide medical care, does not give any advice, and is not a substitute for the doctor&#x27;s clinical decisions.">ClinicQ চিকিৎসা সেবা দেয় না, কোনো পরামর্শ দেয় না, এবং ডাক্তারবাবুর ক্লিনিক্যাল সিদ্ধান্তের বিকল্প নয়।</li>
+      <li data-en="When a clinic opens an account, the clinic will keep its own login and password secure. The clinic is responsible for the patient data created on its behalf.">ক্লিনিক অ্যাকাউন্ট খুললে ক্লিনিক নিজের লগইন ও পাসওয়ার্ড সুরক্ষিত রাখবেন। ক্লিনিকের হয়ে তৈরি রোগীর তথ্যের দায়িত্ব ক্লিনিকের।</li>
+      <li data-en="Subscriptions are monthly. If payment is not made, the service may stop in the next cycle. A patient&#x27;s ongoing line is never stopped.">সাবস্ক্রিপশন মাসিক। পরিশোধ না হলে সেবা পরের চক্রে বন্ধ হতে পারে। রোগীর চলতি লাইন কখনো বন্ধ করা হয় না।</li>
+      <li data-en="Using the service for anything illegal, for fake tokens, or to view another patient&#x27;s data is prohibited.">সেবার ব্যবহারে কোনো বেআইনি কাজ, ভুয়া টোকেন বা অন্য রোগীর তথ্য দেখা নিষিদ্ধ।</li>
+      <li data-en="ClinicQ may change the service&#x27;s features or prices with advance notice. The current month keeps the earlier price.">ClinicQ আগাম নোটিশ দিয়ে সেবার ফিচার বা দাম বদলাতে পারে। চলতি মাসের জন্য আগের দামই প্রযোজ্য।</li>
     </ul>
-    <p>বিল ও ইনভয়েস জারি করে <b>Kazi Parvez Anjum</b>, prop. ClinicQ, মোহাম্মদপুর, মুর্শিদাবাদ, পশ্চিমবঙ্গ · GSTIN 19AQNPA1807A1ZD।</p>
+    <p data-en="Bills and invoices are issued by &lt;b&gt;Kazi Parvez Anjum&lt;/b&gt;, prop. ClinicQ, Mohammadpur, Murshidabad, West Bengal · GSTIN 19AQNPA1807A1ZD.">বিল ও ইনভয়েস জারি করে <b>Kazi Parvez Anjum</b>, prop. ClinicQ, মোহাম্মদপুর, মুর্শিদাবাদ, পশ্চিমবঙ্গ · GSTIN 19AQNPA1807A1ZD।</p>
   </div>
 
   <div class="policy" id="privacy">
-    <span class="updated">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
-    <h3>গোপনীয়তা নীতি</h3>
-    <p>রোগীর তথ্য ক্লিনিকের, আমাদের নয়। আমরা যা সংগ্রহ করি:</p>
+    <span class="updated" data-en="Last updated · 4 December 2026">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
+    <h3 data-en="Privacy policy">গোপনীয়তা নীতি</h3>
+    <p data-en="Patient data belongs to the clinic, not to us. What we collect:">রোগীর তথ্য ক্লিনিকের, আমাদের নয়। আমরা যা সংগ্রহ করি:</p>
     <ul>
-      <li><b>রোগীর কাছ থেকে:</b> নাম, মোবাইল নম্বর, এবং ক্লিনিকের চাইলে বয়স ও লিঙ্গ — টোকেন দেওয়ার জন্য।</li>
-      <li><b>ক্লিনিকের কাছ থেকে:</b> ডাক্তারের নাম, চেম্বারের ঠিকানা, ফোন, এবং বিলের জন্য GSTIN (থাকলে)।</li>
-      <li><b>স্বয়ংক্রিয়ভাবে:</b> সেবা চালানোর জন্য প্রয়োজনীয় লগ ও ডিভাইস তথ্য।</li>
+      <li data-en="&lt;b&gt;From patients:&lt;/b&gt; name, mobile number, and, if the clinic wants, age and gender — to issue a token."><b>রোগীর কাছ থেকে:</b> নাম, মোবাইল নম্বর, এবং ক্লিনিকের চাইলে বয়স ও লিঙ্গ — টোকেন দেওয়ার জন্য।</li>
+      <li data-en="&lt;b&gt;From clinics:&lt;/b&gt; the doctor&#x27;s name, chamber address, phone, and GSTIN for billing (if any)."><b>ক্লিনিকের কাছ থেকে:</b> ডাক্তারের নাম, চেম্বারের ঠিকানা, ফোন, এবং বিলের জন্য GSTIN (থাকলে)।</li>
+      <li data-en="&lt;b&gt;Automatically:&lt;/b&gt; logs and device information needed to run the service."><b>স্বয়ংক্রিয়ভাবে:</b> সেবা চালানোর জন্য প্রয়োজনীয় লগ ও ডিভাইস তথ্য।</li>
     </ul>
-    <p>আমরা রোগীর তথ্য বিক্রি করি না, বিজ্ঞাপনদাতাকে দিই না, এবং ক্লিনিকের বাইরে কারও সঙ্গে ভাগ করি না — শুধুমাত্র আইনি বাধ্যবাধকতা ছাড়া। বিজ্ঞাপন কেবল দোকানের নাম ও ছবি দেখায়, কোনো রোগীর তথ্য নয়। ক্লিনিক সেবা ছাড়লে অনুরোধে তাদের সব তথ্য ফেরত দেওয়া হয়; অনুরোধ না এলে অ্যাকাউন্ট বন্ধের ৯০ দিন পরে তথ্য মুছে ফেলা হয়। কোনো প্রশ্নে লিখুন hello@clinicqindia.com।</p>
+    <p data-en="We do not sell patient data, do not give it to advertisers, and do not share it with anyone outside the clinic — except where the law requires it. Ads show only a shop&#x27;s name and picture, never any patient data. If a clinic leaves the service, all its data is returned on request; if no request comes, the data is deleted 90 days after the account is closed. For any question, write to hello@clinicqindia.com.">আমরা রোগীর তথ্য বিক্রি করি না, বিজ্ঞাপনদাতাকে দিই না, এবং ক্লিনিকের বাইরে কারও সঙ্গে ভাগ করি না — শুধুমাত্র আইনি বাধ্যবাধকতা ছাড়া। বিজ্ঞাপন কেবল দোকানের নাম ও ছবি দেখায়, কোনো রোগীর তথ্য নয়। ক্লিনিক সেবা ছাড়লে অনুরোধে তাদের সব তথ্য ফেরত দেওয়া হয়; অনুরোধ না এলে অ্যাকাউন্ট বন্ধের ৯০ দিন পরে তথ্য মুছে ফেলা হয়। কোনো প্রশ্নে লিখুন hello@clinicqindia.com।</p>
   </div>
 
   <div class="policy" id="refund">
-    <span class="updated">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
-    <h3>বাতিল ও ফেরত নীতি</h3>
+    <span class="updated" data-en="Last updated · 4 December 2026">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
+    <h3 data-en="Cancellation and refund policy">বাতিল ও ফেরত নীতি</h3>
     <ul>
-      <li><b>৭ দিনের ফ্রি ট্রায়াল:</b> এই সময়ে কোনো টাকা কাটা হয় না। কার্ড বা অগ্রিম লাগে না।</li>
-      <li><b>মাসিক প্ল্যান:</b> যখন খুশি বাতিল করা যায়, কোনো লক-ইন নেই। বাতিল করলে যে মাসের দাম দেওয়া হয়েছে সেই মাসের শেষ পর্যন্ত সেবা চালু থাকে।</li>
-      <li><b>বাৎসরিক প্ল্যান:</b> এক বছরের পেমেন্ট ফেরতযোগ্য নয়, তবে বেসিক থেকে প্রো-তে আপগ্রেড করা যায় (পার্থক্য দিয়ে)।</li>
-      <li><b>ভুল কাটা বা দ্বিগুণ কাটা:</b> জানালে ৭ কর্মদিবসের মধ্যে সম্পূর্ণ ফেরত। এর বাইরে সাধারণত টাকা ফেরত দেওয়া হয় না — বাতিল করলে পরের মাস থেকে আর কাটা হয় না, এটাই মূল সুরক্ষা।</li>
-      <li><b>সেবা বন্ধ হলে:</b> আমাদের দিক থেকে সেবা বন্ধ হলে অবশিষ্ট সময়ের অনুপাতে ফেরত দেওয়া হয়।</li>
+      <li data-en="&lt;b&gt;7-day free trial:&lt;/b&gt; no money is charged during this time. No card or advance payment needed."><b>৭ দিনের ফ্রি ট্রায়াল:</b> এই সময়ে কোনো টাকা কাটা হয় না। কার্ড বা অগ্রিম লাগে না।</li>
+      <li data-en="&lt;b&gt;Monthly plan:&lt;/b&gt; cancel whenever you like, no lock-in. After cancelling, the service stays on until the end of the month that has been paid for."><b>মাসিক প্ল্যান:</b> যখন খুশি বাতিল করা যায়, কোনো লক-ইন নেই। বাতিল করলে যে মাসের দাম দেওয়া হয়েছে সেই মাসের শেষ পর্যন্ত সেবা চালু থাকে।</li>
+      <li data-en="&lt;b&gt;Yearly plan:&lt;/b&gt; the one-year payment is not refundable, but you can upgrade from Basic to Pro (by paying the difference)."><b>বাৎসরিক প্ল্যান:</b> এক বছরের পেমেন্ট ফেরতযোগ্য নয়, তবে বেসিক থেকে প্রো-তে আপগ্রেড করা যায় (পার্থক্য দিয়ে)।</li>
+      <li data-en="&lt;b&gt;Wrong charge or double charge:&lt;/b&gt; a full refund within 7 working days of telling us. Beyond this, money is generally not refunded — once you cancel, nothing is charged from the next month, and that is the main protection."><b>ভুল কাটা বা দ্বিগুণ কাটা:</b> জানালে ৭ কর্মদিবসের মধ্যে সম্পূর্ণ ফেরত। এর বাইরে সাধারণত টাকা ফেরত দেওয়া হয় না — বাতিল করলে পরের মাস থেকে আর কাটা হয় না, এটাই মূল সুরক্ষা।</li>
+      <li data-en="&lt;b&gt;If the service stops:&lt;/b&gt; if the service is stopped from our side, the remaining time is refunded in proportion."><b>সেবা বন্ধ হলে:</b> আমাদের দিক থেকে সেবা বন্ধ হলে অবশিষ্ট সময়ের অনুপাতে ফেরত দেওয়া হয়।</li>
     </ul>
-    <p>ফেরতের অনুরোধ billing@clinicqindia.com অথবা +91 96473 60882-এ জানান। ফেরত আসল পেমেন্ট পদ্ধতিতেই (UPI AutoPay) ফেরত যায়।</p>
+    <p data-en="Send refund requests to billing@clinicqindia.com or +91 96473 60882. Refunds go back to the original payment method (UPI AutoPay).">ফেরতের অনুরোধ billing@clinicqindia.com অথবা +91 96473 60882-এ জানান। ফেরত আসল পেমেন্ট পদ্ধতিতেই (UPI AutoPay) ফেরত যায়।</p>
   </div>
 </section>
 
@@ -520,18 +542,59 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
   <div class="wrap foot">
     <div>
       <b style="font-family:var(--font-head);font-size:18px;color:var(--brand)">ClinicQ</b><br>
-      মোহাম্মদপুর, মুর্শিদাবাদ, পশ্চিমবঙ্গ · hello@clinicqindia.com · +91 96473 60882<br>
+      <span data-en="Mohammadpur, Murshidabad, West Bengal · hello@clinicqindia.com · +91 96473 60882">মোহাম্মদপুর, মুর্শিদাবাদ, পশ্চিমবঙ্গ · hello@clinicqindia.com · +91 96473 60882</span><br>
       Kazi Parvez Anjum, prop. ClinicQ<br>
       <span style="font-family:var(--font-mono);font-size:12px;letter-spacing:.04em">GSTIN 19AQNPA1807A1ZD</span>
     </div>
     <div class="foot-links">
-      <a href="#terms">শর্তাবলী</a>
-      <a href="#privacy">গোপনীয়তা</a>
-      <a href="#refund">ফেরত নীতি</a>
-      <a href="#contact">যোগাযোগ</a>
+      <a href="#terms" data-en="Terms">শর্তাবলী</a>
+      <a href="#privacy" data-en="Privacy">গোপনীয়তা</a>
+      <a href="#refund" data-en="Refund policy">ফেরত নীতি</a>
+      <a href="#contact" data-en="Contact">যোগাযোগ</a>
     </div>
   </div>
 </footer>
 
+<script>
+// Language toggle: Bengali is the page as written; English comes from each element's data-en.
+// Order: ?lang= in the link > Bengali for visitors arriving from a search engine > the saved choice > Bengali.
+(function () {
+  var KEY = 'clinicq:site-lang';
+  var els = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  var bn = els.map(function (el) { return el.innerHTML; });
+  var title = { bn: document.title, en: 'ClinicQ — patient records, prescriptions and the waiting-room TV' };
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
+  var current = 'bn';
+  function apply(lang) {
+    if (lang === current) return;
+    els.forEach(function (el, i) { el.innerHTML = lang === 'en' ? el.getAttribute('data-en') : bn[i]; });
+    current = lang;
+    document.documentElement.lang = lang;
+    document.title = title[lang];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+  }
+  var q = null;
+  try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  var lang = 'bn';
+  if (q === 'en' || q === 'bn') {
+    lang = q;
+  } else if (!/(^|\.)(google|bing|yahoo|duckduckgo|yandex)\./i.test((function () { try { return new URL(document.referrer).hostname; } catch (e) { return ''; } })())) {
+    try { if (localStorage.getItem(KEY) === 'en') lang = 'en'; } catch (e) {}
+  }
+  apply(lang);
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var next = b.getAttribute('data-lang');
+      apply(next);
+      try { localStorage.setItem(KEY, next); } catch (e) {}
+      try {
+        var u = new URL(location.href);
+        if (next === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang');
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+    });
+  });
+})();
+</script>
 </body>
 </html>
