@@ -12,16 +12,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ClinicQ — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি</title>
-<meta name="description" content="রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে। ক্লিনিকের জন্য একটাই অ্যাপ।">
+<meta name="description" content="ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ClinicQ">
 <meta property="og:locale" content="bn_IN">
 <meta property="og:url" content="https://clinicqindia.com/">
 <meta property="og:title" content="ClinicQ — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
-<meta property="og:description" content="রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে। ক্লিনিকের জন্য একটাই অ্যাপ।">
+<meta property="og:description" content="ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।">
 
 <meta name="twitter:title" content="ClinicQ — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
-<meta name="twitter:description" content="রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে। ক্লিনিকের জন্য একটাই অ্যাপ।">
+<meta name="twitter:description" content="ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।">
 <meta name="theme-color" content="#0b6b60">
 <meta property="og:image" content="https://clinicqindia.com/og.png">
 <meta property="og:image:width" content="1200">
@@ -563,6 +563,8 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
   var els = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
   var bn = els.map(function (el) { return el.innerHTML; });
   var title = { bn: document.title, en: 'ClinicQ — patient records, prescriptions and the waiting-room TV' };
+  var desc = { bn: 'ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।', en: 'Clinic software for small clinics: tokens, prescriptions, and a waiting-room TV that calls patients in Bengali. Setup included, anywhere in West Bengal.' };
+  var descTags = Array.prototype.slice.call(document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]'));
   var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
   var current = 'bn';
   function apply(lang) {
@@ -571,6 +573,7 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
     current = lang;
     document.documentElement.lang = lang;
     document.title = title[lang];
+    descTags.forEach(function (m) { m.setAttribute('content', desc[lang]); });
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
   }
   var q = null;
