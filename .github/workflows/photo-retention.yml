@@ -1,0 +1,62 @@
+name: ClinicQ photo retention
+
+# Nightly, 03:00 IST (21:30 UTC the day before).
+# Clears lab report files and prescription photos from visits older than 30 days.
+# A prescription photo is kept when the visit has no typed medicines (it is then the only record).
+# The visit rows themselves are never deleted. Counts are written to apiLog_c (action photo_purge)
+# and shown in this run's summary.
+
+on:
+  schedule:
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Count only, change nothing (true/false)'
+        required: false
+        default: 'true'
+
+jobs:
+  retention:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Call photo-retention
+        env:
+          APPER_API_KEY: ${{ secrets.APPER_API_KEY }}
+          APPER_PROJECT_ID: ${{ secrets.APPER_PROJECT_ID }}
+          CRON_SECRET: ${{ secrets.CRON_SECRET }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
+        run: |
+          set -euo pipefail
+          URL="https://api.apper.io/v1/functions/${APPER_PROJECT_ID}/photo-retention"
+          BODY=$(jq -nc --argjson dry "$DRY_RUN" '{dryRun:$dry}')
+          echo "request: ${BODY}"
+
+          HTTP=$(curl -sS -o response.json -w '%{http_code}' \
+            -X POST "$URL" \
+            -H "Authorization: ${APPER_API_KEY}" \
+            -H "X-Cron-Secret: ${CRON_SECRET}" \
+            -H 'Content-Type: application/json' \
+            -d "$BODY")
+
+          echo "--- HTTP ${HTTP} ---"
+          cat response.json
+          jq -c '.value // .' response.json > body.json
+          {
+            echo "### ClinicQ photo retention"
+            echo ""
+            echo "| | |"
+            echo "|---|---|"
+            echo "| Dry run | $(jq -r '.dryRun' body.json) |"
+            echo "| Cutoff (visits before) | $(jq -r '.cutoff' body.json) |"
+            echo "| Visits changed | $(jq -r '.visits' body.json) |"
+            echo "| Prescription photos removed | $(jq -r '.rxPhotos' body.json) |"
+            echo "| Lab report files removed | $(jq -r '.labFiles' body.json) |"
+            echo "| Photos kept (no typed medicines) | $(jq -r '.keptPhotoOnly' body.json) |"
+            echo "| Still to do next night | $(jq -r '.remaining' body.json) |"
+            echo "| Failed | $(jq -r '.failed // 0' body.json) |"
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$HTTP" != "200" ]; then
+            echo "::error::photo-retention returned HTTP ${HTTP}"
+            exit 1
+          fi
