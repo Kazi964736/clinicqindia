@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "include": ["/*"],
+  "include": [
+    "/*"
+  ],
   "exclude": [
-    "/index.html",
     "/favicon.ico",
     "/favicon-32.png",
     "/icon-180.png",
