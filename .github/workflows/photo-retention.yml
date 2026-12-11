@@ -6,9 +6,9 @@ name: ClinicQ photo retention
 # The visit rows themselves are never deleted. Counts are written to apiLog_c (action photo_purge)
 # and shown in this run's summary.
 
+# The nightly 03:00 IST run now comes from cron-job.org, which calls the Apper function directly
+# (GitHub's scheduler started these runs 5-18 hours late). This file stays for manual runs only.
 on:
-  schedule:
-    - cron: '30 21 * * *'
   workflow_dispatch:
     inputs:
       dry_run:

@@ -4,9 +4,9 @@ name: ClinicQ api log retention
 # Deletes only the log actions that are safe to discard. Audit-relevant actions
 # are never deleted by this job.
 
+# The nightly 03:30 IST run now comes from cron-job.org, which calls the Apper function directly
+# (GitHub's scheduler started these runs 5-18 hours late). This file stays for manual runs only.
 on:
-  schedule:
-    - cron: '0 22 * * *'
   workflow_dispatch:
     inputs:
       days:
