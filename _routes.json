@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/index.html",
+    "/favicon.ico",
+    "/favicon-32.png",
+    "/icon-180.png",
+    "/icon-192.png",
+    "/icon-512.png",
+    "/og.png",
+    "/og-image.jpg",
+    "/site.webmanifest",
+    "/cdn-cgi/*"
+  ]
+}

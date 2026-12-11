@@ -1,4 +1,6 @@
-
+# Fallback only. App addresses are served on clinicqindia.com by functions/_middleware.js,
+# and Cloudflare skips these rules for any address a Function answers. They apply only if
+# Functions are ever switched off or over their daily limit: then app links go to the Apper address.
 /tv                https://clinicq-native.apper.so/tv                302
 /tv/*              https://clinicq-native.apper.so/tv/:splat         302
 /book              https://clinicq-native.apper.so/book              302
