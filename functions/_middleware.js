@@ -96,6 +96,11 @@ export async function proxy(request, fetchImpl = fetch) {
 }
 
 export async function onRequest(context) {
+  // TEMPORARY preview check, removed before merge.
+  const dbg = new URL(context.request.url);
+  if (dbg.searchParams.has('__mwdebug')) {
+    return new Response('MWDEBUG path=' + dbg.pathname + ' query=' + dbg.search + ' isApp=' + isApp(context.request) + ' mode=' + context.request.headers.get('Sec-Fetch-Mode'), { headers: { 'content-type': 'text/plain' } });
+  }
   if (!isApp(context.request)) {
     return context.next();
   }
