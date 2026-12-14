@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" hreflang="bn" href="https://clinicqindia.com/dpa/">
+<link rel="alternate" hreflang="en" href="https://clinicqindia.com/dpa/?lang=en">
+<link rel="alternate" hreflang="x-default" href="https://clinicqindia.com/dpa/">
+<meta name="theme-color" content="#0b6b60">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ডেটা প্রসেসিং চুক্তি (DPA) | ClinicQ</title>
+<meta name="description" content="ClinicQ ও ক্লিনিকের মধ্যে ডেটা প্রসেসিং চুক্তি ডাউনলোড করুন।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf8f3;
+  --surface:#fffdf9;
+  --surface-2:#f4efe6;
+  --ink:#14211f;
+  --dim:#5c6b68;
+  --brand:#0b6b60;
+  --brand-dim:#0a544b;
+  --brand-soft:#e6f2ef;
+  --accent:#b3541e;
+  --accent-soft:#fbf0e6;
+  --gold:#a8822f;
+  --border:rgba(20,33,31,0.11);
+  --border-strong:rgba(20,33,31,0.2);
+  --shadow:0 1px 2px rgba(20,33,31,.04), 0 8px 24px -12px rgba(20,33,31,.18);
+  --shadow-lg:0 2px 4px rgba(20,33,31,.05), 0 24px 48px -24px rgba(20,33,31,.28);
+  --font-head:'Anek Bangla','Noto Sans Bengali',serif;
+  --font-body:'Noto Sans Bengali','DM Sans',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#101715;
+    --surface:#16201d;
+    --surface-2:#1c2724;
+    --ink:#eef3f1;
+    --dim:#9baca7;
+    --brand:#4fd1bb;
+    --brand-dim:#7ee0ce;
+    --brand-soft:#16302c;
+    --accent:#e08a52;
+    --accent-soft:#2a1d15;
+    --gold:#d6b064;
+    --border:rgba(255,255,255,0.10);
+    --border-strong:rgba(255,255,255,0.18);
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.6);
+    --shadow-lg:0 2px 4px rgba(0,0,0,.35), 0 24px 48px -24px rgba(0,0,0,.75);
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(11,107,96,.07), transparent 60%),
+    radial-gradient(900px 500px at -10% 30%, rgba(179,84,30,.05), transparent 55%),
+    var(--bg);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:17px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:var(--font-head);font-weight:700;line-height:1.3;margin:0}
+p{margin:0}
+a{color:var(--brand);text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.mono{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+
+/* ---------- header ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:var(--bg);
+  background:color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.logo{display:flex;align-items:baseline;gap:10px}
+.logo b{font-family:var(--font-head);font-size:24px;color:var(--brand);letter-spacing:-0.02em}
+.logo span{font-size:12.5px;color:var(--dim)}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:14.5px;color:var(--dim);font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;
+  background:var(--brand);color:#fff;border:1px solid transparent;
+  transition:transform .15s ease, background .15s ease;
+}
+.btn:hover{background:var(--brand-dim);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--border-strong)}
+.btn.ghost:hover{background:var(--surface-2);transform:none}
+.lbl-short{display:none}
+@media (prefers-color-scheme: dark){ .btn{color:#0b1a17} }
+footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:13.5px;color:var(--dim)}
+.foot-links{display:flex;gap:20px;flex-wrap:wrap}
+.lbl-short{display:none}
+main.wrap{max-width:790px;padding-block:clamp(40px,9vw,98px)}
+h1{font-size:clamp(29px,5vw,44px);letter-spacing:-.02em}
+.version{color:var(--dim);margin:10px 0 28px;font-size:15px}
+main .btn{margin-top:28px}
+@media(max-width:600px){.wrap{padding:0 18px}.logo span,.lbl-long{display:none}.lbl-short{display:inline}.foot-links{gap:10px 16px}}
+.lang-switch{display:inline-flex;gap:2px;padding:3px;border:1px solid var(--border-strong);border-radius:999px;background:var(--surface)}
+.lang-switch button{border:0;background:transparent;color:var(--dim);font:600 13px/1 var(--font-body);padding:7px 11px;border-radius:999px;cursor:pointer}
+.lang-switch button[aria-pressed="true"]{background:var(--brand);color:var(--bg)}
+.lang-switch button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="/" class="logo"><b>ClinicQ</b><span data-en="Not a খাতা — a record.">খাতা নয়, রেকর্ড।</span></a>
+      <div class="lang-switch" role="group" aria-label="Language / ভাষা"><button type="button" data-lang="bn" aria-pressed="true"><span class="lbl-long">বাংলা</span><span class="lbl-short">বাং</span></button><button type="button" data-lang="en" aria-pressed="false"><span class="lbl-long">English</span><span class="lbl-short">EN</span></button></div>
+  </div>
+</header>
+<main class="wrap">
+  <h1 data-en="Data Processing Agreement (DPA)">ডেটা প্রসেসিং চুক্তি (DPA)</h1>
+  <p class="version" data-en="Version 1.1 · 11 December 2026">সংস্করণ ১.১ · ১১ ডিসেম্বর ২০২৬</p>
+  <p data-en="The DPA sets out how your clinic and ClinicQ handle patient data.">রোগীর তথ্য কীভাবে ব্যবহার করা হবে, তা নিয়ে আপনার ক্লিনিক ও ClinicQ-এর মধ্যে এই চুক্তি।</p>
+  <p data-en="Your clinic decides what to collect, why and for how long.">কোন তথ্য সংগ্রহ করা হবে, কেন এবং কতদিন রাখা হবে, তা আপনার ক্লিনিক ঠিক করে।</p>
+  <p data-en="ClinicQ stores and uses the data only on your clinic’s instructions.">ClinicQ শুধু আপনার ক্লিনিকের নির্দেশে সেই তথ্য সংরক্ষণ ও ব্যবহার করে।</p>
+  <a class="btn" href="/docs/ClinicQ_DPA.pdf" download="ClinicQ_DPA.pdf" data-en="Download DPA (PDF)">চুক্তি ডাউনলোড করুন (PDF)</a>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <b style="font-family:var(--font-head);font-size:18px;color:var(--brand)">ClinicQ</b><br>
+      <span data-en="Mohammadpur, Murshidabad, West Bengal · hello@clinicqindia.com · +91 96473 60882">মোহাম্মদপুর, মুর্শিদাবাদ, পশ্চিমবঙ্গ · hello@clinicqindia.com · +91 96473 60882</span><br>
+      Kazi Parvez Anjum, prop. ClinicQ<br>
+      <span style="font-family:var(--font-mono);font-size:12px;letter-spacing:.04em">GSTIN 19AQNPA1807A1ZD</span>
+    </div>
+    <div class="foot-links">
+      <a href="/#terms" data-en="Terms">শর্তাবলী</a>
+      <a href="/#privacy" data-en="Privacy">গোপনীয়তা</a>
+      <a href="/dpa" data-en="Data Processing Agreement (DPA)">ডেটা প্রসেসিং চুক্তি (DPA)</a>
+      <a href="/#refund" data-en="Refund policy">ফেরত নীতি</a>
+      <a href="/#contact" data-en="Contact">যোগাযোগ</a>
+    </div>
+  </div>
+</footer>
+<script>
+// Language toggle: Bengali is the page as written; English comes from each element's data-en.
+// Order: ?lang= in the link > Bengali for visitors arriving from a search engine > the saved choice > Bengali.
+(function () {
+  var KEY = 'clinicq:site-lang';
+  var els = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
+  var bn = els.map(function (el) { return el.innerHTML; });
+  var title = { bn: document.title, en: 'Data Processing Agreement (DPA) | ClinicQ' };
+  var desc = { bn: document.querySelector('meta[name="description"]').content, en: 'Download the agreement between your clinic and ClinicQ.' };
+  var descTags = Array.prototype.slice.call(document.querySelectorAll('meta[name="description"]'));
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
+  var current = 'bn';
+  function apply(lang) {
+    if (lang === current) return;
+    els.forEach(function (el, i) { el.innerHTML = lang === 'en' ? el.getAttribute('data-en') : bn[i]; });
+    current = lang;
+    document.documentElement.lang = lang;
+    document.title = title[lang];
+    descTags.forEach(function (m) { m.setAttribute('content', desc[lang]); });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+  }
+  var q = null;
+  try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
+  var lang = 'bn';
+  if (q === 'en' || q === 'bn') {
+    lang = q;
+  } else if (!/(^|\.)(google|bing|yahoo|duckduckgo|yandex)\./i.test((function () { try { return new URL(document.referrer).hostname; } catch (e) { return ''; } })())) {
+    try { if (localStorage.getItem(KEY) === 'en') lang = 'en'; } catch (e) {}
+  }
+  apply(lang);
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var next = b.getAttribute('data-lang');
+      apply(next);
+      try { localStorage.setItem(KEY, next); } catch (e) {}
+      try {
+        var u = new URL(location.href);
+        if (next === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang');
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>
