@@ -1,33 +1,32 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png">
-<link rel="manifest" href="/site.webmanifest">
+<link rel="icon" href="/favicon.ico?v=20261220" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=20261220">
+<link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png?v=20261220">
+<link rel="manifest" href="/site.webmanifest?v=20261220">
 <link rel="alternate" hreflang="bn" href="https://clinicqindia.com/">
 <link rel="alternate" hreflang="en" href="https://clinicqindia.com/?lang=en">
 <link rel="alternate" hreflang="x-default" href="https://clinicqindia.com/">
-<meta name="theme-color" content="#0b6b60">
+<meta name="theme-color" content="#7b13b8">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ClinicQ — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি</title>
+<title>ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি</title>
 <meta name="description" content="ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="ClinicQ">
+<meta property="og:site_name" content="ClinicQIndia">
 <meta property="og:locale" content="bn_IN">
 <meta property="og:url" content="https://clinicqindia.com/">
-<meta property="og:title" content="ClinicQ — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
+<meta property="og:title" content="ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
 <meta property="og:description" content="Clinic software for small clinics — tokens, prescriptions, Bengali TV. Setup included. | ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, বাংলা টিভি। সেটআপ সহ।">
 
-<meta name="twitter:title" content="ClinicQ — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
+<meta name="twitter:title" content="ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
 <meta name="twitter:description" content="Clinic software for small clinics — tokens, prescriptions, Bengali TV. Setup included. | ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, বাংলা টিভি। সেটআপ সহ।">
-<meta name="theme-color" content="#0b6b60">
-<meta property="og:image" content="https://clinicqindia.com/og.png">
+<meta property="og:image" content="https://clinicqindia.com/og.png?v=20261220">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ClinicQ — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
-<meta name="twitter:image" content="https://clinicqindia.com/og.png">
+<meta property="og:image:alt" content="ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
+<meta name="twitter:image" content="https://clinicqindia.com/og.png?v=20261220">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -228,14 +227,17 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
 }
 @media (max-width:560px){
   body{font-size:16px}
-  .nav{height:auto;min-height:60px;padding:8px 0;gap:10px}
-  .logo img{width:166px}
-  .nav-actions{flex:1 1 100%;justify-content:space-between;flex-wrap:wrap;gap:6px}
-  .nav .btn{padding:9px 13px;font-size:13.5px;white-space:nowrap}
+  header .nav{height:auto;min-height:60px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:10px 18px;gap:8px 10px}
+  .logo{grid-column:1;grid-row:1;min-width:0}
+  .logo img{width:172px;max-width:100%}
+  .nav-actions{display:contents}
+  .lang-switch{grid-column:2;grid-row:1;justify-self:end}
+  .nav .btn{grid-row:3;justify-content:center;padding:9px 10px!important;font-size:13px!important;white-space:nowrap}
+  .nav-actions .btn.ghost{grid-column:1}
+  .nav-actions .btn:not(.ghost){grid-column:2}
   .lbl-long{display:none}
   .lbl-short{display:inline}
-  .nav{flex-wrap:wrap;row-gap:8px}
-  .nav-links{flex:1 1 0;min-width:0}
+  .nav-links{grid-column:1/-1;grid-row:2;gap:12px;justify-content:space-between;min-width:0;mask-image:none;-webkit-mask-image:none;padding:2px 0 4px}
   .lang-switch button{padding:7px 9px}
   .problems,.ways{grid-template-columns:1fr}
   .price-table{font-size:13.5px}
@@ -580,7 +582,7 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
   var KEY = 'clinicq:site-lang';
   var els = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
   var bn = els.map(function (el) { return el.innerHTML; });
-  var title = { bn: document.title, en: 'ClinicQ — patient records, prescriptions and the waiting-room TV' };
+  var title = { bn: document.title, en: 'ClinicQIndia — patient records, prescriptions and the waiting-room TV' };
   var desc = { bn: 'ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।', en: 'Clinic software for small clinics: tokens, prescriptions, and a waiting-room TV that calls patients in Bengali. Setup included, anywhere in West Bengal.' };
   var descTags = Array.prototype.slice.call(document.querySelectorAll('meta[name="description"]'));
   var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
