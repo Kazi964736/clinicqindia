@@ -11,23 +11,73 @@
 <meta name="theme-color" content="#7b13b8">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি</title>
-<meta name="description" content="ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।">
+<title>ClinicQIndia — পশ্চিমবঙ্গের ক্লিনিক ম্যানেজমেন্ট ও রোগীর কিউ সফটওয়্যার</title>
+<meta name="description" content="পশ্চিমবঙ্গের ছোট ক্লিনিকের জন্য ক্লিনিক ম্যানেজমেন্ট সফটওয়্যার। রোগীর রেকর্ড, ডিজিটাল প্রেসক্রিপশন, টোকেন বুকিং ও বাংলায় টিভি কিউ একসঙ্গে।">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ClinicQIndia">
 <meta property="og:locale" content="bn_IN">
+<meta property="og:locale:alternate" content="en_IN">
 <meta property="og:url" content="https://clinicqindia.com/">
-<meta property="og:title" content="ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
-<meta property="og:description" content="Clinic software for small clinics — tokens, prescriptions, Bengali TV. Setup included. | ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, বাংলা টিভি। সেটআপ সহ।">
+<meta property="og:title" content="Clinic Management &amp; Patient Queue Software in West Bengal | ClinicQIndia">
+<meta property="og:description" content="Clinic management and patient queue software for small clinics in West Bengal. Manage patient records, digital prescriptions, token booking and Bengali TV queues.">
 
-<meta name="twitter:title" content="ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
-<meta name="twitter:description" content="Clinic software for small clinics — tokens, prescriptions, Bengali TV. Setup included. | ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, বাংলা টিভি। সেটআপ সহ।">
+<meta name="twitter:title" content="Clinic Management &amp; Patient Queue Software in West Bengal | ClinicQIndia">
+<meta name="twitter:description" content="Clinic management and patient queue software for small clinics in West Bengal. Manage patient records, digital prescriptions, token booking and Bengali TV queues.">
 <meta property="og:image" content="https://clinicqindia.com/og.png?v=20261220">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ClinicQIndia — রোগীর রেকর্ড, প্রেসক্রিপশন আর টিভি">
 <meta name="twitter:image" content="https://clinicqindia.com/og.png?v=20261220">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://clinicqindia.com/#organization",
+      "name": "ClinicQIndia",
+      "alternateName": "ClinicQ",
+      "url": "https://clinicqindia.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://clinicqindia.com/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "description": "Clinic management and patient queue software for small clinics in West Bengal, India.",
+      "sameAs": [
+        "https://www.facebook.com/532196279974287",
+        "https://maps.google.com/maps?cid=1634228272265202170"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-96473-60882",
+        "email": "hello@clinicqindia.com",
+        "contactType": "sales"
+      },
+      "areaServed": {
+        "@type": "AdministrativeArea",
+        "name": "West Bengal, India"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://clinicqindia.com/#website",
+      "url": "https://clinicqindia.com/",
+      "name": "ClinicQIndia",
+      "alternateName": "ClinicQ",
+      "publisher": {
+        "@id": "https://clinicqindia.com/#organization"
+      },
+      "inLanguage": [
+        "bn-IN",
+        "en-IN"
+      ]
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
@@ -585,8 +635,8 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
   var KEY = 'clinicq:site-lang';
   var els = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
   var bn = els.map(function (el) { return el.innerHTML; });
-  var title = { bn: document.title, en: 'ClinicQIndia — patient records, prescriptions and the waiting-room TV' };
-  var desc = { bn: 'ছোট ক্লিনিকের সফটওয়্যার — টোকেন, প্রেসক্রিপশন, আর ওয়েটিং রুমের টিভি বাংলায় রোগী ডাকে। সেটআপ সহ, পশ্চিমবঙ্গের যেকোনো জেলায়।', en: 'Clinic software for small clinics: tokens, prescriptions, and a waiting-room TV that calls patients in Bengali. Setup included, anywhere in West Bengal.' };
+  var title = { bn: document.title, en: 'Clinic Management & Patient Queue Software in West Bengal | ClinicQIndia' };
+  var desc = { bn: 'পশ্চিমবঙ্গের ছোট ক্লিনিকের জন্য ক্লিনিক ম্যানেজমেন্ট সফটওয়্যার। রোগীর রেকর্ড, ডিজিটাল প্রেসক্রিপশন, টোকেন বুকিং ও বাংলায় টিভি কিউ একসঙ্গে।', en: 'Clinic management and patient queue software for small clinics in West Bengal. Manage patient records, digital prescriptions, token booking and Bengali TV queues.' };
   var descTags = Array.prototype.slice.call(document.querySelectorAll('meta[name="description"]'));
   var buttons = Array.prototype.slice.call(document.querySelectorAll('.lang-switch button'));
   var current = 'bn';
