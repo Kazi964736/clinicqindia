@@ -445,6 +445,26 @@ footer{background:#edf6f3}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 
+
+/* ---------- recorded product walkthrough ---------- */
+#demo{scroll-margin-top:88px}
+.demo-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:34px;align-items:center;padding:24px;background:var(--surface);border:1px solid var(--border);border-radius:22px;box-shadow:var(--shadow-lg)}
+.demo-video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#111b17;object-fit:contain;overflow:hidden}
+.demo-copy{display:grid;gap:14px;align-content:start;min-width:0}
+.demo-copy h3{font-size:clamp(22px,2.5vw,28px);color:#173b36}
+.demo-copy p{color:var(--dim);font-size:14px;line-height:1.7}
+.demo-copy .btn{justify-self:start}
+.demo-copy .demo-note{font-size:12.5px;color:var(--dim);border-top:1px solid var(--border);padding-top:12px}
+.hero-actions .video-jump{color:var(--brand);font-weight:700}
+.demo-time{font-size:12px;letter-spacing:.05em;color:var(--brand);font-weight:700}
+@media(max-width:760px){
+  .hero-actions .video-jump{grid-column:1/-1}
+  .demo-layout{grid-template-columns:1fr;gap:18px;padding:12px;border-radius:16px}
+  .demo-video{border-radius:10px}
+  .demo-copy{padding:5px 6px 8px;gap:10px}
+  .demo-copy .btn{width:100%;justify-content:center}
+}
+
 </style>
 </head>
 <body>
@@ -477,6 +497,7 @@ footer{background:#edf6f3}
       <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20request%20a%20demo." target="_blank" rel="noopener" data-en="Request a Demo on WhatsApp">হোয়াটসঅ্যাপে ডেমো চাই</a>
       <a class="btn ghost" href="tel:+919647360882" data-en="Call &lt;span class=&quot;call-number&quot;&gt;+91 96473 60882&lt;/span&gt;">ফোন করুন <span class="call-number">+91 96473 60882</span></a>
       <a class="btn ghost" href="#price" data-en="See prices">দাম দেখুন</a>
+      <a class="btn ghost video-jump" href="#demo" data-en="▷ Watch video">▷ ভিডিও দেখুন</a>
     </div>
     <div class="trust">
       <span data-en="&lt;svg width=&quot;15&quot; height=&quot;15&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot;&gt;&lt;path d=&quot;M20 6L9 17l-5-5&quot;/&gt;&lt;/svg&gt; Patients need no app"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> রোগীর কোনো অ্যাপ লাগে না</span>
@@ -516,6 +537,26 @@ footer{background:#edf6f3}
     <p class="preview-disclaimer" data-en="Illustration, not a screenshot of the actual software.">এটি নমুনা চিত্র, সফটওয়্যারের আসল স্ক্রিনশট নয়।</p>
   </aside>
 </div>
+
+
+<section class="wrap" id="demo" aria-labelledby="demo-heading">
+  <div class="sec-head">
+    <h2 id="demo-heading" data-en="See how ClinicQ works">ClinicQ কীভাবে কাজ করে, দেখে নিন।</h2>
+  </div>
+  <div class="demo-layout">
+    <video class="demo-video" controls playsinline preload="none" poster="/clinicq-demo-poster.webp" width="1280" height="720" aria-label="ClinicQ Bengali product walkthrough">
+      <source src="/clinicq-demo-bn.mp4" type="video/mp4">
+      <a href="/clinicq-demo-bn.mp4">ClinicQ ভিডিও দেখুন / Watch the ClinicQ video</a>
+    </video>
+    <div class="demo-copy">
+      <span class="demo-time" data-en="BENGALI WALKTHROUGH · 8 MIN 25 SEC">বাংলা ভিডিও গাইড · ৮ মিনিট ২৫ সেকেন্ড</span>
+      <h3 data-en="From the patient's token to the day's accounts">রোগীর টোকেন থেকে দিনের হিসাব পর্যন্ত</h3>
+      <p data-en="See online booking, reception, Bengali TV queue, patient records, prescriptions and billing in action.">অনলাইন বুকিং, রিসেপশন, বাংলায় টিভি কিউ, রোগীর রেকর্ড, প্রেসক্রিপশন ও বিলের ব্যবহার দেখুন।</p>
+      <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20book%20a%20free%20demo." target="_blank" rel="noopener" data-en="Book a Free Demo">ফ্রি ডেমো বুক করুন</a>
+      <p class="demo-note" data-en="Recorded on an earlier version with sample records. Some screens may differ; the pharmacy module is not currently available. See current pricing below.">নমুনা রেকর্ড দিয়ে আগের সংস্করণে তৈরি ভিডিও। কিছু স্ক্রিন বদলেছে; ফার্মেসি সুবিধা বর্তমানে চালু নেই। বর্তমান দাম নিচে দেখুন।</p>
+    </div>
+  </div>
+</section>
 
 <section class="wrap">
   <div class="sec-head">
