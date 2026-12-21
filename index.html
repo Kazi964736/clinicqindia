@@ -83,14 +83,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#fbf8f3;
-  --surface:#fffdf9;
-  --surface-2:#f4efe6;
-  --ink:#14211f;
-  --dim:#5c6b68;
-  --brand:#0b6b60;
-  --brand-dim:#0a544b;
-  --brand-soft:#e6f2ef;
+  --bg:#f5faf9;
+  --surface:#ffffff;
+  --surface-2:#edf5f3;
+  --ink:#162b2a;
+  --dim:#4f6662;
+  --brand:#08776a;
+  --brand-dim:#07594f;
+  --brand-soft:#e5f4ef;
   --accent:#b3541e;
   --accent-soft:#fbf0e6;
   --gold:#a8822f;
@@ -101,25 +101,6 @@
   --font-head:'Anek Bangla','Noto Sans Bengali',serif;
   --font-body:'Noto Sans Bengali','DM Sans',system-ui,sans-serif;
   --font-mono:'JetBrains Mono',ui-monospace,monospace;
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    --bg:#101715;
-    --surface:#16201d;
-    --surface-2:#1c2724;
-    --ink:#eef3f1;
-    --dim:#9baca7;
-    --brand:#4fd1bb;
-    --brand-dim:#7ee0ce;
-    --brand-soft:#16302c;
-    --accent:#e08a52;
-    --accent-soft:#2a1d15;
-    --gold:#d6b064;
-    --border:rgba(255,255,255,0.10);
-    --border-strong:rgba(255,255,255,0.18);
-    --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.6);
-    --shadow-lg:0 2px 4px rgba(0,0,0,.35), 0 24px 48px -24px rgba(0,0,0,.75);
-  }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -168,7 +149,7 @@ header{
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--border-strong)}
 .btn.ghost:hover{background:var(--surface-2);transform:none}
 .lbl-short{display:none}
-@media (prefers-color-scheme: dark){ .btn{color:#0b1a17} }
+
 
 /* ---------- hero ---------- */
 .hero{padding:72px 0 64px;display:grid;grid-template-columns:1.25fr .85fr;gap:56px;align-items:start}
@@ -308,6 +289,160 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
 .lang-switch button{border:0;background:transparent;color:var(--dim);font:600 13px/1 var(--font-body);padding:7px 11px;border-radius:999px;cursor:pointer}
 .lang-switch button[aria-pressed="true"]{background:var(--brand);color:var(--bg)}
 .lang-switch button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* ClinicQ marketing refresh — public site only */
+:root{color-scheme:light;--bg:#f5faf9;--surface:#fff;--border:rgba(8,65,57,.13);--border-strong:rgba(8,65,57,.24)}
+body{background:linear-gradient(180deg,#f4fbf8 0,#fff 900px,#f6faf9 100%);line-height:1.7}
+html{scroll-padding-top:95px}
+.wrap{max-width:1170px;padding-left:28px;padding-right:28px}
+header{background:rgba(255,255,255,.96);box-shadow:0 2px 12px rgba(12,62,54,.05)}
+.nav{height:76px;gap:16px}
+.logo img{width:200px;background:transparent}
+.nav-links{gap:22px;flex:1;justify-content:center}
+.nav-links a{font-size:14px}
+.btn{justify-content:center;min-height:44px;border-radius:10px;letter-spacing:0}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #7141b8;outline-offset:3px}
+.btn.ghost{background:#fff}
+.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:50px;align-items:center;padding-top:70px;padding-bottom:60px}
+.hero-title{letter-spacing:-.025em}
+.hero .lede{font-size:19px;line-height:1.75;color:#435e58}
+.eyebrow{margin-bottom:20px}
+.hero-actions{gap:10px;margin-bottom:22px}
+.hero-actions .btn:first-child{box-shadow:0 7px 18px rgba(8,119,106,.19)}
+.hero-actions .btn:last-child{border-color:transparent;background:transparent;color:var(--brand);padding-left:10px;padding-right:10px}
+.trust{gap:9px 18px;font-size:13.5px}
+.hero-price{max-width:56ch;border-top:1px solid var(--border);padding-top:16px;margin-top:20px;font-size:13.5px;color:var(--dim);display:grid;gap:4px}
+.hero-price a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.queue-preview{padding:21px;background:#fff;border:1px solid var(--border);border-radius:24px;box-shadow:0 22px 60px -30px rgba(9,79,69,.42);min-width:0}
+.preview-caption{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.preview-kicker{font-size:14px;font-weight:700;color:var(--ink)}
+.preview-example{font-size:11.5px;font-weight:600;color:var(--brand-dim);background:var(--brand-soft);padding:4px 9px;border-radius:20px}
+.tv-display{background:#102b39;color:#fff;border:6px solid #dfe7e7;border-radius:17px;padding:20px 18px 16px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.10)}
+.tv-top{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #476573;padding-bottom:12px;gap:10px;flex-wrap:wrap}
+.tv-brand{font:700 18px/1.3 'DM Sans',system-ui,sans-serif;color:#fff;letter-spacing:-.055em}
+.tv-brand span{color:#7fe4d1}
+.tv-live{font-size:12px;color:#d1eae4}
+.tv-main{display:grid;gap:4px;justify-items:center;padding:20px 0 18px}
+.tv-main>span:first-child{font-weight:600;font-size:18px;color:#d3e9e5}
+.tv-main strong{font-family:var(--font-head);font-size:clamp(70px,10vw,106px);line-height:1.1;color:#88ebd4;font-weight:700;letter-spacing:.015em}
+.tv-call{font-size:14px;color:#fff}
+.tv-next{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tv-next>div{display:grid;gap:3px;text-align:center;background:#234452;border:1px solid #3c5c67;border-radius:10px;padding:10px 7px;color:#def0ec;font-size:12.5px}
+.tv-next b{font-size:27px;color:#fff;font-family:var(--font-head);line-height:1.15}
+.preview-bottom{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:15px}
+.preview-feature{display:flex;align-items:center;gap:9px;background:#f3f9f7;padding:12px 10px;border-radius:10px}
+.preview-feature b,.preview-feature small{display:block;line-height:1.5}
+.preview-feature b{font-size:13px;color:#1b3933}
+.preview-feature small{font-size:11.5px;color:#526b65;margin-top:3px}
+.feature-symbol{display:grid;place-items:center;flex:0 0 30px;height:30px;background:#d8efe8;color:#0a695e;border-radius:8px;font-size:19px;font-weight:700}
+.preview-disclaimer{font-size:11.5px;color:#4f6662;margin-top:12px;text-align:center}
+section{padding-top:42px;padding-bottom:42px}
+.sec-head{padding-bottom:12px;margin-bottom:24px;border-bottom-color:var(--border)}
+.sec-head .mono{display:none}
+#price .sec-head .mono{display:block}
+.sec-head h2{font-size:clamp(27px,3vw,34px);color:#173b36}
+.problem{background:#fff9f2;border-color:#ead9c6;color:#4c3928;box-shadow:0 2px 12px rgba(60,42,15,.025)}
+.problems{gap:15px}
+.gets{gap:14px 18px}
+.gets .get{padding:14px 16px;border:1px solid var(--border);background:#fff;border-radius:12px;box-shadow:0 2px 6px rgba(8,65,57,.025)}
+.way .num{display:none}
+.way{padding:23px;border-radius:15px}
+.way h3{color:#123f39;font-size:20px}
+.price-table{font-size:15px;border-collapse:separate;border-spacing:0}
+.price-table th{font-family:var(--font-body);text-transform:none;letter-spacing:0;font-size:14px}
+.price-table td{vertical-align:middle}
+.price-table td.num{font-weight:700;font-size:17px;color:var(--brand-dim)}
+.price-table .plan{font-size:18px}
+.price-note>span:first-child{padding:19px 22px;border:1px solid var(--border);background:#fff;border-radius:13px}
+.policy{padding:18px 24px;background:#fff}
+.policy summary{align-items:center}
+.policy summary h3{margin:0}
+.policy-body{padding-top:12px}
+.policy-body .updated{display:block;margin:0 0 12px}
+footer{background:#edf6f3}
+@media (max-width:1100px){
+  .nav-links{gap:15px}.logo img{width:170px}
+}
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;max-width:740px;gap:26px;padding-top:46px;padding-bottom:34px}
+  .queue-preview{max-width:100%}
+  .hero .lede{max-width:55ch}
+  .nav-links{justify-content:flex-start;gap:14px;mask-image:none}
+  .nav{flex-wrap:wrap;height:auto;min-height:60px;padding-top:10px;padding-bottom:8px}
+  .nav-actions{margin-left:auto}
+  html{scroll-padding-top:130px}
+}
+@media (max-width:700px){
+  .wrap{padding-left:19px;padding-right:19px}
+  header .nav{display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-rows:auto auto;gap:8px 9px;min-height:0;padding:8px 15px 7px}
+  .logo{grid-column:1;grid-row:1;min-width:0}
+  .logo img{width:153px;max-width:100%;height:auto}
+  .nav-actions{display:contents}
+  .lang-switch{grid-column:2;grid-row:1;justify-self:end;gap:0;padding:2px}
+  .lang-switch button{padding:7px 8px;font-size:12px}
+  .nav .lbl-long{display:none}.nav .lbl-short{display:inline}
+  .nav .btn:not(.ghost){grid-column:3;grid-row:1;padding:7px 11px!important;font-size:12px!important;min-height:34px;white-space:nowrap}
+  .nav .btn.ghost{grid-row:2;grid-column:3;padding:4px 7px!important;font-size:11.5px!important;min-height:30px;white-space:nowrap}
+  .nav-links{grid-row:2;grid-column:1/3;justify-content:space-between;gap:10px;overflow-x:auto;scrollbar-width:none;padding:0;align-self:stretch;mask-image:none}
+  .nav-links a{font-size:12px;display:flex;align-items:center;min-height:30px}
+  html{scroll-padding-top:105px}
+  .hero{padding-top:30px;padding-bottom:28px;gap:24px}
+  .hero-title{font-size:clamp(34px,9.4vw,48px);margin-bottom:12px}
+  .eyebrow{margin-bottom:15px;font-size:12px}
+  .hero .lede{font-size:16.5px;line-height:1.7;margin-bottom:22px}
+  .hero-actions{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:9px;margin-bottom:18px}
+  .hero-actions .btn{font-size:13.5px;padding:10px 7px;white-space:normal;text-align:center}
+  .hero-actions .btn:first-child{grid-column:1/-1;font-size:15px;min-height:48px}
+  .hero-actions .btn:last-child{border:1px solid var(--border-strong);background:#fff}
+  .trust{font-size:12.5px;gap:7px 14px}
+  .hero-price{font-size:12.5px;padding-top:12px;margin-top:15px}
+  .queue-preview{padding:14px;border-radius:18px}
+  .preview-caption{gap:7px;margin-bottom:11px}
+  .preview-kicker{font-size:13px}.preview-example{font-size:10.5px}
+  .tv-display{padding:14px 11px;border-width:5px;border-radius:13px}
+  .tv-top{padding-bottom:9px}
+  .tv-main{padding:14px 0}
+  .tv-main strong{font-size:76px}
+  .tv-main>span:first-child{font-size:15px}
+  .tv-call{font-size:13px}
+  .tv-next>div{font-size:11.5px;padding:9px 5px}
+  .preview-feature{padding:9px 8px;gap:7px;align-items:flex-start}
+  .preview-feature b{font-size:11.75px}.preview-feature small{font-size:10.5px}
+  .feature-symbol{flex-basis:24px;height:24px;font-size:15px}
+  section{padding-top:29px;padding-bottom:29px}
+  .sec-head{gap:8px;margin-bottom:17px}
+  .sec-head h2{font-size:26px}
+  #price .sec-head .mono{font-size:10px;letter-spacing:.02em}
+  .price-table{display:block;width:100%;background:transparent;box-shadow:none;border:0;overflow:visible;border-radius:0}
+  .price-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  .price-table tbody{display:grid;gap:13px}
+  .price-table tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;background:#fff;border:1px solid var(--border);border-radius:14px;padding:17px;box-shadow:var(--shadow)}
+  .price-table tr.hot{background:#e5f4ef;border-color:#a3d6c9}
+  .price-table td,.price-table tr.hot td{border:0;background:transparent;padding:0!important;min-width:0}
+  .price-table td.plan,.price-table td:nth-child(2){grid-column:1/-1}
+  .price-table .plan,html[lang=en] .price-table .plan{font-size:18px;line-height:1.45}
+  .price-table td:nth-child(2){margin:9px 0 12px;font-size:14px;line-height:1.6;color:var(--dim)}
+  .price-table td.num{font-size:17px!important;line-height:1.5;border-top:1px solid var(--border);padding-top:12px!important;white-space:normal;overflow-wrap:break-word}
+  .price-table td.num:last-child{padding-left:12px!important}
+  .price-table td.num::before{display:block;font-size:11px;font-weight:500;color:#4f6662;margin-bottom:3px}
+  .price-table td:nth-child(3)::before{content:"GST ছাড়া"}
+  .price-table td:nth-child(4)::before{content:"GST সহ (১৮%)"}
+  html[lang=en] .price-table td:nth-child(3)::before{content:"Without GST"}
+  html[lang=en] .price-table td:nth-child(4)::before{content:"With GST (18%)"}
+  .price-note>span:first-child{padding:14px 16px}
+  .contact-card{padding:20px 17px}
+  .policy{padding:16px 17px}
+  .policy summary h3{font-size:17px}
+}
+@media (max-width:360px){
+  header .nav{padding-left:10px;padding-right:10px;gap:7px}
+  .logo img{width:130px}
+  .nav-links a{font-size:11px}
+  .nav .btn.ghost{font-size:10.5px!important}
+  .preview-bottom{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
 </style>
 </head>
 <body>
@@ -315,14 +450,14 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
 <header>
   <div class="wrap nav">
     <a class="logo" href="#" aria-label="ClinicQIndia home"><img src="/clinicqindia-logo.webp" width="1026" height="250" alt="ClinicQIndia — Every Minute Matters." fetchpriority="high"></a>
-    <nav class="nav-links">
+    <nav class="nav-links" aria-label="Main navigation">
       <a href="#how" data-en="How it works">কীভাবে কাজ করে</a>
       <a href="#price" data-en="Pricing">দাম</a>
       <a href="#faq" data-en="Questions">প্রশ্ন</a>
       <a href="#contact" data-en="Contact">যোগাযোগ</a>
     </nav>
     <div class="nav-actions">
-      <div class="lang-switch" role="group" aria-label="Language / ভাষা"><button type="button" data-lang="bn" aria-pressed="true"><span class="lbl-long">বাংলা</span><span class="lbl-short">বাং</span></button><button type="button" data-lang="en" aria-pressed="false"><span class="lbl-long">English</span><span class="lbl-short">EN</span></button></div>
+      <div class="lang-switch" role="group" aria-label="Language / ভাষা"><button type="button" data-lang="bn" aria-label="বাংলা" aria-pressed="true"><span class="lbl-long">বাংলা</span><span class="lbl-short">বাং</span></button><button type="button" data-lang="en" aria-label="English" aria-pressed="false"><span class="lbl-long">English</span><span class="lbl-short">EN</span></button></div>
       <a class="btn ghost" href="https://app.clinicqindia.com/doctor/login" target="_blank" rel="noopener" style="padding:10px 16px;font-size:14px">Staff login</a>
       <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20request%20a%20demo." target="_blank" rel="noopener"><span class="lbl-long" data-en="Request a Demo">ডেমো চাই</span><span class="lbl-short" data-en="Demo">ডেমো</span></a>
     </div>
@@ -334,7 +469,7 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
 <div class="wrap hero">
   <div>
     <div class="eyebrow fade" data-en="&lt;i&gt;&lt;/i&gt; Live in Murshidabad · First 7 days free"><i></i> মুর্শিদাবাদে চালু · প্রথম ৭ দিন ফ্রি</div>
-    <h1 class="hero-title fade" data-en="Not a খাতা, &lt;em&gt;a record.&lt;/em&gt;">খাতা নয়, <em>রেকর্ড।</em></h1>
+    <h1 class="hero-title fade" data-en="Beyond paper, &lt;em&gt;better records.&lt;/em&gt;">খাতা নয়, <em>রেকর্ড।</em></h1>
     <p class="lede fade" data-en="The patient&#x27;s full history, prescriptions (প্রেসক্রিপশন), the day&#x27;s accounts — and the waiting-room TV calls patients in Bengali.">রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে।</p>
     <div class="hero-actions fade">
       <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20request%20a%20demo." target="_blank" rel="noopener" data-en="Request a Demo on WhatsApp">হোয়াটসঅ্যাপে ডেমো চাই</a>
@@ -346,26 +481,37 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
       <span data-en="&lt;svg width=&quot;15&quot; height=&quot;15&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot;&gt;&lt;path d=&quot;M20 6L9 17l-5-5&quot;/&gt;&lt;/svg&gt; No card or advance payment"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> কার্ড বা অগ্রিম লাগে না</span>
       <span data-en="&lt;svg width=&quot;15&quot; height=&quot;15&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2.5&quot;&gt;&lt;path d=&quot;M20 6L9 17l-5-5&quot;/&gt;&lt;/svg&gt; No lock-in"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg> কোনো লক-ইন নেই</span>
     </div>
+    <div class="hero-price">
+      <span data-en="Basic from ₹999/month + GST. One-time setup ₹2,999 separately.">বেসিক ₹999/মাস + GST। এককালীন সেটআপ ₹2,999 আলাদা।</span>
+      <a href="#price" data-en="Founding offer: ₹599/month for 3 months for first 10 clinics + GST.">ফাউন্ডিং অফার: প্রথম ১০টি ক্লিনিক, ৩ মাস ₹599/মাস + GST।</a>
+    </div>
   </div>
 
-  <aside class="snap fade">
-    <span class="mono" data-en="Price">দাম</span>
-    <div class="snap-row">
-      <div data-en="&lt;b&gt;₹599/month&lt;/b&gt;&lt;small&gt;Founding · first 10 clinics, 3 months&lt;/small&gt;"><b>₹599/মাস</b><small>ফাউন্ডিং · প্রথম ১০টি ক্লিনিক, ৩ মাস</small></div>
+  <aside class="queue-preview" aria-label="Illustrative example of Bengali TV queue">
+    <div class="preview-caption">
+      <span class="preview-kicker" data-en="ClinicQ in action">ক্লিনিককিউ কীভাবে কাজ করে</span>
+      <span class="preview-example" data-en="Illustration · sample tokens">নমুনা চিত্র · ডেমো টোকেন</span>
     </div>
-    <div class="snap-row">
-      <div data-en="&lt;b&gt;₹999/month&lt;/b&gt;&lt;small&gt;Basic · one doctor, one chamber · digital prescriptions and follow-ups&lt;/small&gt;"><b>₹999/মাস</b><small>বেসিক · একজন ডাক্তার, একটি চেম্বার · ডিজিটাল প্রেসক্রিপশন ও ফলো-আপ</small></div>
+    <div class="tv-display">
+      <div class="tv-top">
+        <span class="tv-brand">ClinicQ<span>India</span></span>
+        <span class="tv-live" data-en="Queue example">কিউ নমুনা</span>
+      </div>
+      <div class="tv-main">
+        <span data-en="Now serving">এখন চলছে</span>
+        <strong data-en="12">১২</strong>
+        <span class="tv-call" data-en="Please proceed to the chamber">চেম্বারে আসুন</span>
+      </div>
+      <div class="tv-next">
+        <div><span data-en="Next token">পরের টোকেন</span><b data-en="13">১৩</b></div>
+        <div><span data-en="After that">তার পরের টোকেন</span><b data-en="14">১৪</b></div>
+      </div>
     </div>
-    <div class="snap-row">
-      <div data-en="&lt;b&gt;₹1,999/month&lt;/b&gt;&lt;small&gt;Pro · one doctor, 3 chambers · digital prescriptions and follow-ups&lt;/small&gt;"><b>₹1,999/মাস</b><small>প্রো · একজন ডাক্তার, ৩টি চেম্বার · ডিজিটাল প্রেসক্রিপশন ও ফলো-আপ</small></div>
+    <div class="preview-bottom">
+      <div class="preview-feature"><span class="feature-symbol" aria-hidden="true">↗</span><div><b data-en="Live token on phone">ফোনে লাইভ টোকেন</b><small data-en="No patient app needed">রোগীর অ্যাপ লাগে না</small></div></div>
+      <div class="preview-feature"><span class="feature-symbol" aria-hidden="true">♪</span><div><b data-en="Bengali TV announcements">বাংলায় টিভি ডাক</b><small data-en="In the waiting room">ওয়েটিং রুমে</small></div></div>
     </div>
-    <div class="snap-row">
-      <div data-en="&lt;b&gt;₹2,999/month&lt;/b&gt;&lt;small&gt;Polyclinic · 5 doctors · digital prescriptions and follow-ups&lt;/small&gt;"><b>₹2,999/মাস</b><small>পলি-ক্লিনিক · ৫ জন ডাক্তার · ডিজিটাল প্রেসক্রিপশন ও ফলো-আপ</small></div>
-    </div>
-    <div class="snap-row">
-      <div data-en="&lt;b&gt;₹2,999 one-time setup&lt;/b&gt;&lt;small&gt;Separate from monthly plans · compounder (কম্পাউন্ডার) training, QR stand, posters, TV setup · ₹999 setup for the first 3 clinics&lt;/small&gt;"><b>₹2,999 এককালীন সেটআপ</b><small>মাসিক প্ল্যানের থেকে আলাদা · কম্পাউন্ডারের ট্রেনিং, QR স্ট্যান্ড, পোস্টার, টিভি সেটআপ · প্রথম ৩টি ক্লিনিকে সেটআপ ₹999</small></div>
-    </div>
-    <div class="snap-note" data-en="18% GST is charged separately on all prices. Pay for a year at once: 12 months for the price of 10.">সব দামের উপর ১৮% GST আলাদা। বছরে একসাথে দিলে ১০ মাসের দামে ১২ মাস।</div>
+    <p class="preview-disclaimer" data-en="Illustration, not a screenshot of the actual software.">এটি নমুনা চিত্র, সফটওয়্যারের আসল স্ক্রিনশট নয়।</p>
   </aside>
 </div>
 
@@ -426,7 +572,7 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
   </div>
   <p style="max-width:70ch;color:var(--dim);margin:0 0 18px" data-en="What is your chamber like — one doctor in one room, one doctor in three places, or several doctors together in one clinic? Three separate plans for the three.">আপনার চেম্বার কেমন — এক ডাক্তারের একটা ঘর, এক ডাক্তারের তিন জায়গা, নাকি এক ক্লিনিকে একসাথে কয়েকজন ডাক্তার? তিনটার জন্য তিনটে আলাদা প্ল্যান।</p>
   <p style="max-width:70ch;margin:0 0 18px;color:var(--dim)" data-en="&lt;b&gt;Standard Basic: ₹999/month + ₹2,999 one-time setup (separate charge).&lt;/b&gt; GST extra; see the offers below."><b>স্ট্যান্ডার্ড বেসিক: ₹999/মাস + ₹2,999 এককালীন সেটআপ (আলাদা চার্জ)।</b> GST আলাদা; নিচে অফার দেখুন।</p>
-  <table class="price-table">
+  <table class="price-table" role="table" aria-label="ClinicQ pricing">
     <thead>
       <tr><th data-en="Plan">প্ল্যান</th><th data-en="What&#x27;s included">কী থাকে</th><th data-en="Without GST">GST ছাড়া</th><th data-en="With GST (18%)">GST সহ (১৮%)</th></tr>
     </thead>
@@ -556,9 +702,10 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
     <span class="mono">Terms · Privacy · Refunds</span>
   </div>
 
-  <div class="policy" id="terms">
+  <details class="policy" id="terms">
+    <summary><h3 data-en="Terms of use">ব্যবহারের শর্তাবলী</h3></summary>
+    <div class="policy-body">
     <span class="updated" data-en="Last updated · 4 December 2026">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
-    <h3 data-en="Terms of use">ব্যবহারের শর্তাবলী</h3>
     <p data-en="ClinicQ is a token (টোকেন) and live-line management service run by Kazi Parvez Anjum (prop. ClinicQ) from Mohammadpur, Murshidabad. The service is for two kinds of users — clinics (doctors, reception and staff) and patients, who take a token through a QR code or a link.">ClinicQ একটি টোকেন ও লাইভ লাইন ব্যবস্থাপনা সেবা, যা Kazi Parvez Anjum (prop. ClinicQ) পরিচালনা করেন — মোহাম্মদপুর, মুর্শিদাবাদ থেকে। এই সেবা দুই ধরনের ব্যবহারকারীর জন্য — ক্লিনিক (ডাক্তার, রিসেপশন ও স্টাফ) এবং রোগী, যিনি QR বা লিঙ্কে টোকেন নেন।</p>
     <ul>
       <li data-en="ClinicQ does not provide medical care, does not give any advice, and is not a substitute for the doctor&#x27;s clinical decisions.">ClinicQ চিকিৎসা সেবা দেয় না, কোনো পরামর্শ দেয় না, এবং ডাক্তারবাবুর ক্লিনিক্যাল সিদ্ধান্তের বিকল্প নয়।</li>
@@ -568,11 +715,13 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
       <li data-en="ClinicQ may change the service&#x27;s features or prices with advance notice. The current month keeps the earlier price.">ClinicQ আগাম নোটিশ দিয়ে সেবার ফিচার বা দাম বদলাতে পারে। চলতি মাসের জন্য আগের দামই প্রযোজ্য।</li>
     </ul>
     <p data-en="Bills and invoices are issued by &lt;b&gt;Kazi Parvez Anjum&lt;/b&gt;, prop. ClinicQ, Mohammadpur, Murshidabad, West Bengal · GSTIN 19AQNPA1807A1ZD.">বিল ও ইনভয়েস জারি করে <b>Kazi Parvez Anjum</b>, prop. ClinicQ, মোহাম্মদপুর, মুর্শিদাবাদ, পশ্চিমবঙ্গ · GSTIN 19AQNPA1807A1ZD।</p>
-  </div>
+    </div>
+  </details>
 
-  <div class="policy" id="privacy">
+  <details class="policy" id="privacy">
+    <summary><h3 data-en="Privacy policy">গোপনীয়তা নীতি</h3></summary>
+    <div class="policy-body">
     <span class="updated" data-en="Last updated · 14 December 2026">সর্বশেষ হালনাগাদ · ১৪ ডিসেম্বর ২০২৬</span>
-    <h3 data-en="Privacy policy">গোপনীয়তা নীতি</h3>
     <p data-en="Patient data belongs to the clinic, not to us. What we collect:">রোগীর তথ্য ক্লিনিকের, আমাদের নয়। আমরা যা সংগ্রহ করি:</p>
     <ul>
       <li data-en="&lt;b&gt;From patients:&lt;/b&gt; name, mobile number, and, if the clinic wants, age and gender — to issue a token."><b>রোগীর কাছ থেকে:</b> নাম, মোবাইল নম্বর, এবং ক্লিনিকের চাইলে বয়স ও লিঙ্গ — টোকেন দেওয়ার জন্য।</li>
@@ -591,11 +740,13 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
       <h4 data-en="Data and privacy">তথ্য ও গোপনীয়তা</h4>
       <p data-en="For any question or complaint about patient data, contact —&lt;br&gt;&lt;b&gt;Kazi Parvez Anjum&lt;/b&gt;, Proprietor, ClinicQ&lt;br&gt;Mohammadpur, Murshidabad, West Bengal 742121&lt;br&gt;Phone and WhatsApp: &lt;a href=&quot;tel:+919647360882&quot;&gt;+91 96473 60882&lt;/a&gt;&lt;br&gt;Email: &lt;a href=&quot;mailto:hello@clinicqindia.com&quot;&gt;hello@clinicqindia.com&lt;/a&gt;&lt;br&gt;We reply within 7 working days.">রোগীর তথ্য সংক্রান্ত কোনো প্রশ্ন বা অভিযোগ থাকলে যোগাযোগ করুন —<br><b>কাজী পারভেজ আনজুম</b>, মালিক, ClinicQ<br>মোহাম্মদপুর, মুর্শিদাবাদ, পশ্চিমবঙ্গ ৭৪২১২১<br>ফোন ও হোয়াটসঅ্যাপ: <a href="tel:+919647360882">+91 96473 60882</a><br>ইমেইল: <a href="mailto:hello@clinicqindia.com">hello@clinicqindia.com</a><br>আমরা ৭ কর্মদিবসের মধ্যে উত্তর দিই।</p>
     </div>
-  </div>
+    </div>
+  </details>
 
-  <div class="policy" id="refund">
+  <details class="policy" id="refund">
+    <summary><h3 data-en="Cancellation and refund policy">বাতিল ও ফেরত নীতি</h3></summary>
+    <div class="policy-body">
     <span class="updated" data-en="Last updated · 4 December 2026">সর্বশেষ হালনাগাদ · ৪ ডিসেম্বর ২০২৬</span>
-    <h3 data-en="Cancellation and refund policy">বাতিল ও ফেরত নীতি</h3>
     <ul>
       <li data-en="&lt;b&gt;7-day free trial:&lt;/b&gt; no money is charged during this time. No card or advance payment needed."><b>৭ দিনের ফ্রি ট্রায়াল:</b> এই সময়ে কোনো টাকা কাটা হয় না। কার্ড বা অগ্রিম লাগে না।</li>
       <li data-en="&lt;b&gt;Monthly plan:&lt;/b&gt; cancel whenever you like, no lock-in. After cancelling, the service stays on until the end of the month that has been paid for."><b>মাসিক প্ল্যান:</b> যখন খুশি বাতিল করা যায়, কোনো লক-ইন নেই। বাতিল করলে যে মাসের দাম দেওয়া হয়েছে সেই মাসের শেষ পর্যন্ত সেবা চালু থাকে।</li>
@@ -604,7 +755,8 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
       <li data-en="&lt;b&gt;If the service stops:&lt;/b&gt; if the service is stopped from our side, the remaining time is refunded in proportion."><b>সেবা বন্ধ হলে:</b> আমাদের দিক থেকে সেবা বন্ধ হলে অবশিষ্ট সময়ের অনুপাতে ফেরত দেওয়া হয়।</li>
     </ul>
     <p data-en="Send refund requests to billing@clinicqindia.com or +91 96473 60882. Refunds are returned by UPI to the account or number the payment came from, within 5–7 working days.">ফেরতের অনুরোধ billing@clinicqindia.com অথবা +91 96473 60882-এ জানান। রিফান্ড UPI-তে ফেরত দেওয়া হয়, যে অ্যাকাউন্ট বা নম্বর থেকে পেমেন্ট এসেছে সেখানেই। ৫–৭ কর্মদিবসের মধ্যে।</p>
-  </div>
+    </div>
+  </details>
 </section>
 
 </main>
@@ -670,6 +822,22 @@ footer{border-top:1px solid var(--border);padding:34px 0 46px;margin-top:20px}
       } catch (e) {}
     });
   });
+})();
+</script>
+<script>
+(function(){
+  function openPolicy(hash){
+    var id=(hash||'').slice(1);
+    if(!['terms','privacy','refund'].includes(id)) return;
+    var target=document.getElementById(id);
+    if(target) target.open=true;
+  }
+  document.addEventListener('click',function(e){
+    var link=e.target.closest('a[href^="#"]');
+    if(link) openPolicy(link.getAttribute('href'));
+  });
+  window.addEventListener('hashchange',function(){openPolicy(location.hash);});
+  openPolicy(location.hash);
 })();
 </script>
 </body>
