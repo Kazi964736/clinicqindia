@@ -465,6 +465,41 @@ footer{background:#edf6f3}
   .demo-copy .btn{width:100%;justify-content:center}
 }
 
+
+/* ---------- sales demo enquiry ---------- */
+#request-demo{scroll-margin-top:88px}
+.booking-layout{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:44px;align-items:start;background:#fff;border:1px solid var(--border);border-radius:22px;padding:36px;box-shadow:var(--shadow-lg)}
+.booking-copy{display:grid;gap:14px;align-content:start}
+.booking-copy h3{font-size:clamp(25px,3vw,34px);color:#173b36;line-height:1.3}
+.booking-copy p{font-size:15px;color:var(--dim);line-height:1.75}
+.booking-points{display:grid;gap:10px;margin:6px 0 2px;padding:0;list-style:none}
+.booking-points li{display:flex;gap:9px;align-items:start;font-size:14px;color:var(--ink)}
+.booking-points li::before{content:"✓";font-weight:700;color:var(--brand);flex-shrink:0}
+.booking-call{font-size:14px;font-weight:600}
+.booking-form{display:grid;gap:15px;min-width:0}
+.booking-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.booking-field{display:grid;gap:5px;min-width:0}
+.booking-field[hidden]{display:none!important}
+.booking-field label{font-size:13.5px;font-weight:600;color:var(--ink)}
+.booking-field input,.booking-field select{box-sizing:border-box;font-family:inherit;font-size:16px;color:var(--ink);border:1px solid var(--border-strong);border-radius:10px;background:#fff;min-height:48px;padding:10px 12px;width:100%;min-width:0}
+.booking-field input:focus-visible,.booking-field select:focus-visible,.booking-form button:focus-visible{outline:3px solid #92d5c9;outline-offset:2px}
+.booking-field input::placeholder{color:#657e78}
+.booking-field select:invalid{color:#657e78}
+.booking-field-full{grid-column:1/-1}
+.booking-form .booking-submit{justify-content:center;min-height:49px;border:0;cursor:pointer;font-family:inherit}
+.booking-form .booking-submit:disabled{opacity:.6;cursor:not-allowed}
+.booking-note{font-size:12.5px;line-height:1.6;color:var(--dim)}
+.booking-error{color:#9b2d2d;font-size:13px;margin:0}
+.booking-error:empty{display:none}
+@media(max-width:760px){
+  .booking-layout{grid-template-columns:1fr;gap:22px;padding:19px;border-radius:16px}
+  .booking-copy{gap:10px}
+  .booking-copy h3{font-size:25px}
+}
+@media(max-width:480px){
+  .booking-fields{grid-template-columns:1fr;gap:12px}
+}
+
 </style>
 </head>
 <body>
@@ -481,7 +516,7 @@ footer{background:#edf6f3}
     <div class="nav-actions">
       <div class="lang-switch" role="group" aria-label="Language / ভাষা"><button type="button" data-lang="bn" aria-label="বাংলা" aria-pressed="true"><span class="lbl-long">বাংলা</span><span class="lbl-short">বাং</span></button><button type="button" data-lang="en" aria-label="English" aria-pressed="false"><span class="lbl-long">English</span><span class="lbl-short">EN</span></button></div>
       <a class="btn ghost" href="https://app.clinicqindia.com/doctor/login" target="_blank" rel="noopener" style="padding:10px 16px;font-size:14px">Staff login</a>
-      <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20request%20a%20demo." target="_blank" rel="noopener"><span class="lbl-long" data-en="Request a Demo">ডেমো চাই</span><span class="lbl-short" data-en="Demo">ডেমো</span></a>
+      <a class="btn" href="#request-demo"><span class="lbl-long" data-en="Book a Demo">ডেমো বুক করুন</span><span class="lbl-short" data-en="Demo">ডেমো</span></a>
     </div>
   </div>
 </header>
@@ -494,7 +529,7 @@ footer{background:#edf6f3}
     <h1 class="hero-title fade" data-en="Beyond paper, &lt;em&gt;better records.&lt;/em&gt;">খাতা নয়, <em>রেকর্ড।</em></h1>
     <p class="lede fade" data-en="The patient&#x27;s full history, prescriptions (প্রেসক্রিপশন), the day&#x27;s accounts — and the waiting-room TV calls patients in Bengali.">রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে।</p>
     <div class="hero-actions fade">
-      <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20request%20a%20demo." target="_blank" rel="noopener" data-en="Request a Demo on WhatsApp">হোয়াটসঅ্যাপে ডেমো চাই</a>
+      <a class="btn" href="#request-demo" data-en="Book a Free Demo">ফ্রি ডেমো বুক করুন</a>
       <a class="btn ghost" href="tel:+919647360882" data-en="Call &lt;span class=&quot;call-number&quot;&gt;+91 96473 60882&lt;/span&gt;">ফোন করুন <span class="call-number">+91 96473 60882</span></a>
       <a class="btn ghost" href="#price" data-en="See prices">দাম দেখুন</a>
       <a class="btn ghost video-jump" href="#demo" data-en="▷ Watch video">▷ ভিডিও দেখুন</a>
@@ -552,9 +587,71 @@ footer{background:#edf6f3}
       <span class="demo-time" data-en="BENGALI WALKTHROUGH · 8 MIN 25 SEC">বাংলা ভিডিও গাইড · ৮ মিনিট ২৫ সেকেন্ড</span>
       <h3 data-en="From the patient's token to the day's accounts">রোগীর টোকেন থেকে দিনের হিসাব পর্যন্ত</h3>
       <p data-en="See online booking, reception, Bengali TV queue, patient records, prescriptions and billing in action.">অনলাইন বুকিং, রিসেপশন, বাংলায় টিভি কিউ, রোগীর রেকর্ড, প্রেসক্রিপশন ও বিলের ব্যবহার দেখুন।</p>
-      <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20book%20a%20free%20demo." target="_blank" rel="noopener" data-en="Book a Free Demo">ফ্রি ডেমো বুক করুন</a>
+      <a class="btn" href="#request-demo" data-en="Book a Free Demo">ফ্রি ডেমো বুক করুন</a>
       <p class="demo-note" data-en="Recorded on an earlier version with sample records. Some screens may differ; the pharmacy module is not currently available. See current pricing below.">নমুনা রেকর্ড দিয়ে আগের সংস্করণে তৈরি ভিডিও। কিছু স্ক্রিন বদলেছে; ফার্মেসি সুবিধা বর্তমানে চালু নেই। বর্তমান দাম নিচে দেখুন।</p>
     </div>
+  </div>
+</section>
+
+
+<section class="wrap" id="request-demo" aria-labelledby="booking-heading">
+  <div class="sec-head">
+    <h2 id="booking-heading" data-en="Book a free demo">ফ্রি ডেমো বুক করুন</h2>
+  </div>
+  <div class="booking-layout">
+    <div class="booking-copy">
+      <h3 data-en="See how ClinicQ fits your clinic">আপনার ক্লিনিকে ClinicQ কীভাবে কাজে লাগবে, দেখে নিন।</h3>
+      <p data-en="Tell us about your clinic. Our team will contact you to arrange a suitable demo time and explain the setup.">আপনার ক্লিনিকের তথ্য দিন। আমাদের টিম যোগাযোগ করে সুবিধামতো ডেমোর সময় ঠিক করবে ও সেটআপ বুঝিয়ে দেবে।</p>
+      <ul class="booking-points">
+        <li data-en="Free product demonstration in Bengali">বাংলায় বিনামূল্যে সফটওয়্যার ডেমো</li>
+        <li data-en="7-day free trial; no subscription or setup fee if you do not continue">৭ দিনের ফ্রি ট্রায়াল; চালিয়ে না গেলে সাবস্ক্রিপশন বা সেটআপ চার্জ নেই</li>
+        <li data-en="For doctors, chambers and polyclinics">ডাক্তার, চেম্বার ও পলি-ক্লিনিকের জন্য</li>
+      </ul>
+      <a class="booking-call" href="tel:+919647360882" data-en="Prefer a call? +91 96473 60882">ফোনে কথা বলুন: +91 96473 60882</a>
+    </div>
+    <form class="booking-form" id="demo-booking-form" aria-label="Request a free ClinicQ demo" novalidate>
+      <div class="booking-fields">
+        <div class="booking-field booking-field-full">
+          <label for="booking-clinic" data-en="Clinic or doctor name *">ক্লিনিক বা ডাক্তারের নাম *</label>
+          <input id="booking-clinic" name="clinic" type="text" maxlength="100" autocomplete="organization" required>
+        </div>
+        <div class="booking-field">
+          <label for="booking-phone" data-en="Contact mobile number *">যোগাযোগের মোবাইল নম্বর *</label>
+          <input id="booking-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="18" placeholder="10-digit mobile" required>
+        </div>
+        <div class="booking-field">
+          <label for="booking-district" data-en="District *">জেলা *</label>
+          <select id="booking-district" name="district" required>
+            <option value="" data-en="Select district">জেলা নির্বাচন করুন</option>
+            <option value="Murshidabad" data-en="Murshidabad">মুর্শিদাবাদ</option>
+            <option value="Nadia" data-en="Nadia">নদিয়া</option>
+            <option value="Birbhum" data-en="Birbhum">বীরভূম</option>
+            <option value="Other" data-en="Other district">অন্য জেলা</option>
+          </select>
+        </div>
+        <div class="booking-field booking-field-full" id="booking-other-district-field" hidden>
+          <label for="booking-other-district" data-en="Enter district name *">জেলার নাম লিখুন *</label>
+          <input id="booking-other-district" name="otherDistrict" type="text" maxlength="80" disabled>
+        </div>
+        <div class="booking-field">
+          <label for="booking-block" data-en="Block / Town *">ব্লক / শহর *</label>
+          <input id="booking-block" name="block" type="text" maxlength="80" required>
+        </div>
+        <div class="booking-field">
+          <label for="booking-time" data-en="Preferred callback time">যোগাযোগের সুবিধাজনক সময়</label>
+          <select id="booking-time" name="callback">
+            <option value="Any time" data-en="Any time">যেকোনো সময়</option>
+            <option value="Morning" data-en="Morning">সকালে</option>
+            <option value="Afternoon" data-en="Afternoon">দুপুরে</option>
+            <option value="Evening" data-en="Evening">সন্ধ্যায়</option>
+          </select>
+        </div>
+      </div>
+      <p class="booking-error" id="booking-error" role="alert" aria-live="polite"></p>
+      <button class="btn booking-submit" id="booking-submit" type="submit" disabled data-en="Continue to WhatsApp">হোয়াটসঅ্যাপে এগিয়ে যান</button>
+      <p class="booking-note" data-en="Your details will open as a draft message in WhatsApp. Press Send there to request your demo; our team will confirm the appointment. Please do not enter patient information.">আপনার তথ্য হোয়াটসঅ্যাপে একটি খসড়া মেসেজ হিসেবে খুলবে। সেখানে Send চাপুন; আমাদের টিম ডেমোর সময় নিশ্চিত করবে। রোগীর কোনো তথ্য লিখবেন না।</p>
+      <noscript><p class="booking-note">ফর্ম ব্যবহার করতে JavaScript চালু করুন অথবা <a href="https://wa.me/919647360882">WhatsApp-এ যোগাযোগ করুন</a>। / Enable JavaScript or contact us on WhatsApp.</p></noscript>
+    </form>
   </div>
 </section>
 
@@ -883,5 +980,70 @@ footer{background:#edf6f3}
   openPolicy(location.hash);
 })();
 </script>
+
+<script>
+(function(){
+  const form=document.getElementById('demo-booking-form');
+  const clinic=document.getElementById('booking-clinic');
+  const phone=document.getElementById('booking-phone');
+  const district=document.getElementById('booking-district');
+  const otherWrap=document.getElementById('booking-other-district-field');
+  const other=document.getElementById('booking-other-district');
+  const block=document.getElementById('booking-block');
+  const time=document.getElementById('booking-time');
+  const error=document.getElementById('booking-error');
+  const submit=document.getElementById('booking-submit');
+  if(!form||!submit)return;
+  const english=()=>document.documentElement.lang==='en';
+  function setOther(){
+    const show=district.value==='Other';
+    otherWrap.hidden=!show;
+    other.disabled=!show;
+    other.required=show;
+  }
+  function normalizePhone(raw){
+    let digits=raw.replace(/\D/g,'');
+    if(digits.length===12&&digits.startsWith('91'))digits=digits.slice(2);
+    return /^[6-9]\d{9}$/.test(digits)?digits:null;
+  }
+  function fail(field,bn,en){
+    error.textContent=english()?en:bn;
+    field.focus();
+  }
+  district.addEventListener('change',setOther);
+  form.addEventListener('input',()=>{error.textContent='';});
+  form.addEventListener('change',()=>{error.textContent='';});
+  document.querySelectorAll('.lang-switch button').forEach(b=>b.addEventListener('click',()=>{
+    error.textContent='';
+    phone.placeholder=english()?'10-digit mobile':'১০ সংখ্যার মোবাইল';
+  }));
+  phone.placeholder=english()?'10-digit mobile':'১০ সংখ্যার মোবাইল';
+  setOther();
+  form.addEventListener('submit',function(event){
+    event.preventDefault();
+    error.textContent='';
+    const name=clinic.value.trim(), mobile=normalizePhone(phone.value);
+    const location=district.value==='Other'?other.value.trim():district.value;
+    const area=block.value.trim();
+    if(!name)return fail(clinic,'ক্লিনিক বা ডাক্তারের নাম লিখুন।','Please enter your clinic or doctor name.');
+    if(!mobile)return fail(phone,'সঠিক ১০ সংখ্যার ভারতীয় মোবাইল নম্বর লিখুন।','Enter a valid 10-digit Indian mobile number.');
+    if(!district.value)return fail(district,'জেলা নির্বাচন করুন।','Please select your district.');
+    if(!location)return fail(other,'জেলার নাম লিখুন।','Please enter your district name.');
+    if(!area)return fail(block,'ব্লক বা শহরের নাম লিখুন।','Please enter your block or town.');
+    const message=[
+      'Hello ClinicQ, I would like to request a free demo.',
+      'Clinic / Doctor: '+name,
+      'Mobile: +91 '+mobile,
+      'District: '+location,
+      'Block / Town: '+area,
+      'Preferred callback: '+time.value,
+      'Source: ClinicQ website'
+    ].join('\n');
+    window.location.assign('https://wa.me/919647360882?text='+encodeURIComponent(message));
+  });
+  submit.disabled=false;
+})();
+</script>
+
 </body>
 </html>
