@@ -861,7 +861,7 @@ footer{background:#edf6f3}
   <details class="policy" id="privacy">
     <summary><h3 data-en="Privacy policy">গোপনীয়তা নীতি</h3></summary>
     <div class="policy-body">
-    <span class="updated" data-en="Last updated · 14 December 2026">সর্বশেষ হালনাগাদ · ১৪ ডিসেম্বর ২০২৬</span>
+    <span class="updated" data-en="Last updated · 21 December 2026">সর্বশেষ হালনাগাদ · ২১ ডিসেম্বর ২০২৬</span>
     <p data-en="Patient data belongs to the clinic, not to us. What we collect:">রোগীর তথ্য ক্লিনিকের, আমাদের নয়। আমরা যা সংগ্রহ করি:</p>
     <ul>
       <li data-en="&lt;b&gt;From patients:&lt;/b&gt; name, mobile number, and, if the clinic wants, age and gender — to issue a token."><b>রোগীর কাছ থেকে:</b> নাম, মোবাইল নম্বর, এবং ক্লিনিকের চাইলে বয়স ও লিঙ্গ — টোকেন দেওয়ার জন্য।</li>
@@ -870,6 +870,7 @@ footer{background:#edf6f3}
       <li data-en="&lt;b&gt;Clinic records:&lt;/b&gt; appointment and token records and the clinic’s billing records."><b>ক্লিনিকের হিসাব ও নথি:</b> অ্যাপয়েন্টমেন্ট ও টোকেনের তথ্য এবং ক্লিনিকের বিলের হিসাব।</li>
       <li data-en="&lt;b&gt;Automatically:&lt;/b&gt; logs and device information needed to run the service."><b>স্বয়ংক্রিয়ভাবে:</b> সেবা চালানোর জন্য প্রয়োজনীয় লগ ও ডিভাইস তথ্য।</li>
     </ul>
+    <p data-en="Public marketing website: Cloudflare Web Analytics measures visits and website performance. We also count demo button clicks, valid demo-form WhatsApp starts, direct WhatsApp clicks and phone clicks with broad district and campaign categories. These event records do not contain names, phone numbers, blocks, message contents or patient records. A click or form start does not confirm an appointment.">পাবলিক মার্কেটিং ওয়েবসাইট: Cloudflare Web Analytics দিয়ে ভিজিট ও ওয়েবসাইটের পারফরম্যান্স মাপা হয়। ডেমো বাটনে ক্লিক, ডেমো ফর্ম থেকে হোয়াটসঅ্যাপ খোলা, সরাসরি হোয়াটসঅ্যাপ ও ফোন ক্লিকের সংখ্যাও জেলা ও প্রচারের সাধারণ শ্রেণি অনুযায়ী মাপা হয়। এই ইভেন্ট রেকর্ডে নাম, ফোন নম্বর, ব্লক, মেসেজের বিষয়বস্তু বা রোগীর রেকর্ড রাখা হয় না। ক্লিক বা ফর্ম শুরু হওয়া মানেই অ্যাপয়েন্টমেন্ট নিশ্চিত নয়।</p>
     <p data-en="Only ClinicQ and the service providers needed to run ClinicQ process patient data on the clinic’s behalf. We follow the clinic’s instructions. Our hosting, database and messaging providers must meet equivalent data protection obligations. The clinic can ask us for their names.">ক্লিনিকের হয়ে শুধু ClinicQ এবং সেবা চালাতে প্রয়োজনীয় পরিষেবা প্রদানকারীরা রোগীর তথ্য প্রক্রিয়া করে। আমরা ক্লিনিকের নির্দেশ মেনে কাজ করি। হোস্টিং, ডেটাবেস ও বার্তা পাঠানোর পরিষেবা প্রদানকারীদেরও তথ্য সুরক্ষার সমমানের শর্ত মেনে চলতে হয়। ক্লিনিক চাইলে আমরা এই সংস্থাগুলোর নাম জানাই।</p>
     <p data-en="We never sell patient data, share it with advertisers or use it for advertising. Ads show only a shop&#x27;s name and picture, never any patient data. If a clinic leaves the service, all its data is returned on request. 90 days after the account is closed, the clinic&#x27;s records are removed from ClinicQ. Uploaded images cannot be deleted from the storage service it runs on, but they become inaccessible from ClinicQ and are not published anywhere. For any question, write to hello@clinicqindia.com.">আমরা কখনও রোগীর তথ্য বিক্রি করি না, বিজ্ঞাপনদাতাদের দিই না বা বিজ্ঞাপনের কাজে ব্যবহার করি না। বিজ্ঞাপন কেবল দোকানের নাম ও ছবি দেখায়, কোনো রোগীর তথ্য নয়। ক্লিনিক সেবা ছাড়লে অনুরোধে তাদের সব তথ্য ফেরত দেওয়া হয়। অ্যাকাউন্ট বন্ধের ৯০ দিন পরে ক্লিনিকের রেকর্ড ClinicQ থেকে সরিয়ে ফেলা হয়। আপলোড করা ছবি ClinicQ যে স্টোরেজ পরিষেবায় চলে সেখান থেকে মোছা যায় না, তবে সেগুলো ClinicQ থেকে আর দেখা যায় না এবং কোথাও প্রকাশ করা হয় না। কোনো প্রশ্নে লিখুন hello@clinicqindia.com।</p>
     <div class="dp">
@@ -995,6 +996,52 @@ footer{background:#edf6f3}
   const submit=document.getElementById('booking-submit');
   if(!form||!submit)return;
   const english=()=>document.documentElement.lang==='en';
+  // Anonymous marketing events only. Never include the contact form's text fields or WhatsApp URL.
+  const analyticsHosts=new Set(['clinicqindia.com','www.clinicqindia.com']);
+  function sourceCategory(){
+    let campaign='';
+    try{campaign=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase();}catch{}
+    const mapping={facebook:'facebook',fb:'facebook',meta:'facebook',instagram:'instagram',ig:'instagram',google:'google',linkedin:'linkedin',clinicq_test:'test'};
+    if(Object.hasOwn(mapping,campaign))return mapping[campaign];
+    if(campaign)return 'other';
+    try{
+      const host=new URL(document.referrer).hostname.toLowerCase();
+      if(/(^|\.)facebook\.com$/.test(host)||host==='fb.com')return 'facebook';
+      if(/(^|\.)instagram\.com$/.test(host))return 'instagram';
+      if(/(^|\.)google\.[a-z.]+$/.test(host))return 'google';
+      if(/(^|\.)linkedin\.com$/.test(host))return 'linkedin';
+      return 'other';
+    }catch{return 'direct';}
+  }
+  const marketingSource=sourceCategory();
+  function trackMarketing(event,district='none'){
+    if(!analyticsHosts.has(location.hostname)||navigator.globalPrivacyControl===true||navigator.doNotTrack==='1')return;
+    const category=event==='whatsapp_form_start'
+      ?(['Murshidabad','Nadia','Birbhum'].includes(district)?district.toLowerCase():'other')
+      :'none';
+    try{
+      fetch('/api/marketing-event',{
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({event,district:category,source:marketingSource}),
+        keepalive:true,
+        credentials:'omit',
+        referrerPolicy:'no-referrer',
+        cache:'no-store'
+      }).catch(()=>{});
+    }catch{}
+  }
+  document.addEventListener('click',function(event){
+    try{
+      const link=event.target.closest('a[href]');
+      if(!link)return;
+      const href=link.getAttribute('href')||'';
+      if(href==='#request-demo')trackMarketing('demo_click');
+      else if(href.startsWith('tel:'))trackMarketing('phone_click');
+      else if(new URL(link.href,location.href).hostname==='wa.me')trackMarketing('whatsapp_direct_click');
+    }catch{}
+  },true);
+
   function setOther(){
     const show=district.value==='Other';
     otherWrap.hidden=!show;
@@ -1039,6 +1086,7 @@ footer{background:#edf6f3}
       'Preferred callback: '+time.value,
       'Source: ClinicQ website'
     ].join('\n');
+    trackMarketing('whatsapp_form_start',district.value);
     window.location.assign('https://wa.me/919647360882?text='+encodeURIComponent(message));
   });
   submit.disabled=false;
