@@ -500,6 +500,32 @@ footer{background:#edf6f3}
   .booking-fields{grid-template-columns:1fr;gap:12px}
 }
 
+
+/* ---------- documented privacy and data-processing commitments ---------- */
+#data-protection{scroll-margin-top:88px}
+.data-protection-intro{max-width:77ch;color:var(--dim);font-size:15px;margin:0 0 22px}
+.data-protection-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.data-protection-card{padding:20px 22px;background:#fff;border:1px solid var(--border);border-radius:15px;min-width:0}
+.data-protection-card h3{font-size:clamp(19px,2vw,22px);color:#173b36;margin:0 0 8px}
+.data-protection-card p{font-size:14px;color:var(--dim);line-height:1.75}
+.data-protection-docs{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;margin-top:16px;padding:22px;background:#eaf5f1;border:1px solid #b6dcd1;border-radius:16px;align-items:start}
+.data-protection-docs h3{font-size:21px;color:#173b36;margin-bottom:8px}
+.data-protection-docs p{font-size:14px;color:var(--dim);line-height:1.75}
+.data-protection-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.data-protection-actions .btn{font-size:14px}
+.data-protection-version{font-size:12px!important;margin-top:8px;line-height:1.5!important}
+.data-protection-contact{font-size:13px;margin-top:15px;color:var(--dim)}
+.data-protection-contact a{font-weight:600;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+@media(max-width:760px){
+  .data-protection-grid{grid-template-columns:1fr;gap:10px}
+  .data-protection-card{padding:17px 18px}
+  .data-protection-docs{grid-template-columns:1fr;gap:20px;padding:18px}
+  .data-protection-actions .btn{justify-content:center;white-space:normal;text-align:center}
+}
+@media(max-width:420px){
+  .data-protection-actions{display:grid;grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body>
@@ -703,6 +729,48 @@ footer{background:#edf6f3}
   <div class="adband">
     <p data-en="&lt;b&gt;Income from the TV.&lt;/b&gt; The waiting-room TV doesn&#x27;t only show tokens. If you wish, ads for nearby shops or businesses can also run — never for medicine shops. Call for details. Ads are off by default."><b>টিভি থেকে আয়।</b> ওয়েটিং রুমের টিভি শুধু টোকেন দেখায় না। চাইলে কাছের দোকান বা প্রতিষ্ঠানের বিজ্ঞাপনও চলতে পারে — ওষুধের দোকানের কখনো নয়। বিস্তারিত জানতে ফোন করুন। বিজ্ঞাপন ডিফল্টে বন্ধ।</p>
   </div>
+</section>
+
+
+<section class="wrap" id="data-protection" aria-labelledby="data-protection-heading">
+  <div class="sec-head">
+    <h2 id="data-protection-heading" data-en="Patient data and privacy">রোগীর তথ্য ও গোপনীয়তা</h2>
+  </div>
+  <p class="data-protection-intro" data-en="Before choosing ClinicQ, understand how your clinic’s records are handled. The commitments below are documented in our published Privacy Policy and Data Processing Agreement (DPA).">ClinicQ বেছে নেওয়ার আগে জেনে নিন আপনার ক্লিনিকের রেকর্ড কীভাবে ব্যবহার করা হয়। নিচের অঙ্গীকারগুলি আমাদের প্রকাশিত গোপনীয়তা নীতি ও ডেটা প্রসেসিং চুক্তিতে (DPA) লেখা আছে।</p>
+  <div class="data-protection-grid">
+    <article class="data-protection-card">
+      <h3 data-en="Your clinic controls its data">আপনার ক্লিনিকের তথ্যের নিয়ন্ত্রণ আপনার</h3>
+      <p data-en="Your clinic decides what patient information is collected, why it is needed and how long it is retained. Under the DPA, ClinicQ processes it to provide the service on your clinic’s instructions.">রোগীর কোন তথ্য সংগ্রহ করা হবে, কেন এবং কতদিন রাখা হবে, তা আপনার ক্লিনিক ঠিক করে। DPA অনুযায়ী, ClinicQ সেবা দেওয়ার জন্য আপনার ক্লিনিকের নির্দেশে তথ্য প্রক্রিয়া করে।</p>
+    </article>
+    <article class="data-protection-card">
+      <h3 data-en="No sale of patient data">রোগীর তথ্য বিক্রি নয়</h3>
+      <p data-en="Our privacy commitments prohibit selling patient data or using it for advertising. Our custom marketing-site enquiry analytics count events without recording contact details or patient records.">আমাদের গোপনীয়তা নীতি অনুযায়ী রোগীর তথ্য বিক্রি বা বিজ্ঞাপনে ব্যবহার করা হয় না। মার্কেটিং ওয়েবসাইটের নিজস্ব এনকোয়ারি অ্যানালিটিক্সে যোগাযোগের তথ্য বা রোগীর রেকর্ড না রেখে শুধু ইভেন্টের সংখ্যা মাপা হয়।</p>
+    </article>
+    <article class="data-protection-card">
+      <h3 data-en="Consent and documented safeguards">সম্মতি ও নথিভুক্ত সুরক্ষার অঙ্গীকার</h3>
+      <p data-en="The clinic is responsible for obtaining and recording patient consent. The DPA sets out commitments for restricted signed-in staff and administrator access, audit logging of changes and encrypted transmission.">রোগীর সম্মতি নেওয়া ও নথিভুক্ত করার দায়িত্ব ক্লিনিকের। DPA-তে অনুমোদিত সাইন-ইন করা কর্মী ও প্রশাসকের মধ্যে অ্যাক্সেস সীমিত রাখা, পরিবর্তনের অডিট লগ এবং এনক্রিপ্টেড তথ্য প্রেরণের অঙ্গীকার রয়েছে।</p>
+    </article>
+    <article class="data-protection-card">
+      <h3 data-en="Data export and exit procedure">তথ্য এক্সপোর্ট ও সেবা ছাড়ার পদ্ধতি</h3>
+      <p data-en="The DPA provides for requesting an export while using ClinicQ and for 90 days after termination. Attachments may require separate assistance. Contact our team to arrange an export or clarify retention and deletion.">DPA অনুযায়ী, সেবা ব্যবহারের সময় ও সেবা বন্ধের পর ৯০ দিন পর্যন্ত তথ্য এক্সপোর্টের অনুরোধ করা যায়। সংযুক্ত ফাইলের জন্য আলাদা সহায়তা লাগতে পারে। তথ্য এক্সপোর্ট, সংরক্ষণ বা মোছার বিষয়ে আমাদের সঙ্গে যোগাযোগ করুন।</p>
+    </article>
+  </div>
+  <div class="data-protection-docs">
+    <div>
+      <h3 data-en="Read the agreement and privacy policy">চুক্তি ও গোপনীয়তা নীতি পড়ুন</h3>
+      <p data-en="The DPA explains responsibilities, retention, patient consent, service providers and notification commitments if ClinicQ becomes aware of a personal data breach affecting the clinic.">DPA-তে দায়িত্ব, তথ্য রাখার সময়, রোগীর সম্মতি, পরিষেবা প্রদানকারী এবং ক্লিনিকের ব্যক্তিগত তথ্যের কোনো লঙ্ঘনের কথা ClinicQ জানতে পারলে জানানোর অঙ্গীকার ব্যাখ্যা করা হয়েছে।</p>
+      <div class="data-protection-actions">
+        <a class="btn" href="/dpa" data-en="Read / Download DPA">DPA পড়ুন / ডাউনলোড করুন</a>
+        <a class="btn ghost" href="#privacy" data-en="Privacy Policy">গোপনীয়তা নীতি</a>
+      </div>
+      <p class="data-protection-version" data-en="DPA version 1.1 · 11 December 2026">DPA সংস্করণ ১.১ · ১১ ডিসেম্বর ২০২৬</p>
+    </div>
+    <div>
+      <h3 data-en="Important: uploaded files">গুরুত্বপূর্ণ: আপলোড করা ফাইল</h3>
+      <p data-en="Removing an uploaded photograph from a patient record is not permanent deletion of the underlying file. The hosting platform currently has a file-deletion limitation. Please review the DPA’s retention terms and consult ClinicQ about attached-file exports and deletion requests.">রোগীর রেকর্ড থেকে আপলোড করা ছবি সরানো মানেই মূল ফাইল স্থায়ীভাবে মুছে ফেলা নয়। হোস্টিং প্ল্যাটফর্মে বর্তমানে ফাইল মোছার সীমাবদ্ধতা রয়েছে। DPA-তে তথ্য সংরক্ষণের শর্ত পড়ুন এবং সংযুক্ত ফাইল এক্সপোর্ট ও মোছার অনুরোধের জন্য ClinicQ-এর সঙ্গে যোগাযোগ করুন।</p>
+    </div>
+  </div>
+  <p class="data-protection-contact"><span data-en="For questions about patient data, exports or privacy:">রোগীর তথ্য, এক্সপোর্ট বা গোপনীয়তা নিয়ে প্রশ্ন থাকলে:</span> <a href="mailto:hello@clinicqindia.com">hello@clinicqindia.com</a> · <a href="tel:+919647360882">+91 96473 60882</a></p>
 </section>
 
 <section class="wrap" id="price">
@@ -912,6 +980,7 @@ footer{background:#edf6f3}
     </div>
     <div class="foot-links">
       <a href="#terms" data-en="Terms">শর্তাবলী</a>
+      <a href="#data-protection" data-en="Data protection">তথ্য সুরক্ষা</a>
       <a href="#privacy" data-en="Privacy">গোপনীয়তা</a>
       <a href="/dpa" data-en="Data Processing Agreement (DPA)">ডেটা প্রসেসিং চুক্তি (DPA)</a>
       <a href="#refund" data-en="Refund policy">ফেরত নীতি</a>
