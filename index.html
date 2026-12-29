@@ -640,6 +640,12 @@ footer{background:#edf6f3}
   .data-protection-actions{display:grid;grid-template-columns:1fr}
 }
 
+  .brand-tagline{font-size:16px;font-weight:700;letter-spacing:0;color:var(--brand-dim);margin:0 0 12px;line-height:1.5}
+  .brand-mission{padding:28px;border:1px solid var(--border);border-radius:16px;background:var(--brand-soft)}
+  .brand-mission h2{font-size:clamp(24px,3vw,32px);margin:0 0 12px}
+  .brand-mission p{max-width:76ch;margin:0 0 12px;line-height:1.75}
+  .brand-mission p:last-child{margin-bottom:0}
+  @media(max-width:560px){.brand-mission{padding:20px}.brand-tagline{font-size:15px}}
   .h1-kicker{display:block;font-family:var(--font-body,inherit);font-size:clamp(15px,2.2vw,19px);font-weight:600;letter-spacing:0;line-height:1.4;color:var(--dim);margin:0 0 .35em}
 </style>
 </head>
@@ -667,8 +673,9 @@ footer{background:#edf6f3}
 <div class="wrap hero">
   <div>
     <div class="eyebrow fade" data-en="&lt;i&gt;&lt;/i&gt; Live in Murshidabad · First 7 days free"><i></i> মুর্শিদাবাদে চালু · প্রথম ৭ দিন ফ্রি</div>
+    <p class="brand-tagline" data-en="Every Minute Matters.">প্রতিটি মিনিট মূল্যবান।</p>
     <h1 class="hero-title fade" data-en="&lt;span class=&quot;h1-kicker&quot;&gt;Clinic management software for West Bengal&lt;/span&gt;Beyond paper, &lt;em&gt;better records.&lt;/em&gt;"><span class="h1-kicker">পশ্চিমবঙ্গের ক্লিনিক ম্যানেজমেন্ট সফটওয়্যার</span>খাতা নয়, <em>রেকর্ড।</em></h1>
-    <p class="lede fade" data-en="The patient&#x27;s full history, prescriptions (প্রেসক্রিপশন), the day&#x27;s accounts — and the waiting-room TV calls patients in Bengali.">রোগীর পুরো হিস্ট্রি, প্রেসক্রিপশন, দিনের হিসাব — আর ওয়েটিং রুমের টিভি বাংলায় রোগীকে ডাকে।</p>
+    <p class="lede fade" data-en="Your time is for patient care, not paperwork. Manage patient history, digital prescriptions, daily accounts and a Bengali waiting-room TV queue in one place.">আপনার সময় চিকিৎসার জন্য, হিসাবের খাতার জন্য নয়। রোগীর রেকর্ড, ডিজিটাল প্রেসক্রিপশন, দিনের হিসাব আর বাংলায় টিভি টোকেন — সব এক জায়গায়।</p>
     <div class="hero-actions fade">
       <a class="btn" href="#request-demo" data-en="Book a Free Demo">ফ্রি ডেমো বুক করুন</a>
       <a class="btn ghost" href="tel:+919647360882" data-en="Call &lt;span class=&quot;call-number&quot;&gt;+91 96473 60882&lt;/span&gt;">ফোন করুন <span class="call-number">+91 96473 60882</span></a>
@@ -798,7 +805,7 @@ footer{background:#edf6f3}
 
 <section class="wrap">
   <div class="sec-head">
-    <h2 data-en="Everyday problems">রোজকার সমস্যা</h2>
+    <h2 data-en="Everyday clinic challenges">ক্লিনিকের রোজকার সমস্যা</h2>
     <span class="mono">The daily problem</span>
   </div>
   <div class="problems">
@@ -811,7 +818,7 @@ footer{background:#edf6f3}
 
 <section class="wrap">
   <div class="sec-head">
-    <h2 data-en="What the clinic gets">ক্লিনিক কী পায়</h2>
+    <h2 data-en="More time for care, less paperwork">চিকিৎসার জন্য আরও সময়, খাতার কাজ কম</h2>
     <span class="mono">What the clinic gets</span>
   </div>
   <div class="gets">
@@ -824,7 +831,15 @@ footer{background:#edf6f3}
     <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Simple mode — the compounder learns it with just two buttons">সহজ মোড — কম্পাউন্ডার দু'টো বোতামেই শিখে যান</span></div>
     <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Bengali, Hindi, English — on any Android phone">বাংলা, হিন্দি, ইংরেজি — যেকোনো অ্যান্ড্রয়েড ফোনে</span></div>
     <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="&lt;b&gt;Polyclinic:&lt;/b&gt; up to 5 doctors in one chamber — each with their own token numbers, one TV screen"><b>পলি-ক্লিনিক:</b> এক চেম্বারে ৫ জন ডাক্তার পর্যন্ত — প্রত্যেকের আলাদা টোকেন নম্বর, একটাই টিভি স্ক্রিন</span></div>
-    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Patient data is safe — it belongs only to your clinic and is never sold">রোগীর তথ্য নিরাপদ — শুধু আপনার ক্লিনিকের, বিক্রি হয় না</span></div>
+    <div class="get"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg><span data-en="Patient information: your clinic controls its use. We do not sell patient data.">রোগীর তথ্যের ব্যবহার আপনার ক্লিনিকের নিয়ন্ত্রণে। আমরা রোগীর তথ্য বিক্রি করি না।</span></div>
+  </div>
+</section>
+
+<section class="wrap" id="about" aria-labelledby="about-heading">
+  <div class="brand-mission">
+    <h2 id="about-heading" data-en="Why ClinicQ exists">ClinicQ কেন</h2>
+    <p data-en="Every minute matters — to a doctor caring for a patient, a receptionist managing a busy queue and a patient waiting for their turn. Our mission is to make everyday clinic management simpler and more accessible, starting in Murshidabad.">চিকিৎসক, রিসেপশন কর্মী কিংবা অপেক্ষারত রোগী — প্রত্যেকের সময় মূল্যবান। মুর্শিদাবাদ থেকে শুরু করে আমাদের লক্ষ্য সাধারণ ক্লিনিক পরিচালনাকে আরও সহজ ও সবার নাগালের মধ্যে আনা।</p>
+    <p data-en="Care first. Bengali-first support, practical technology and transparent pricing.">সবার আগে রোগীর পরিষেবা। বাংলায় সহায়তা, সহজ প্রযুক্তি এবং স্বচ্ছ মূল্য।</p>
   </div>
 </section>
 
@@ -842,7 +857,7 @@ footer{background:#edf6f3}
 
 <section class="wrap">
   <div class="adband">
-    <p data-en="&lt;b&gt;Income from the TV.&lt;/b&gt; The waiting-room TV doesn&#x27;t only show tokens. If you wish, ads for nearby shops or businesses can also run — never for medicine shops. Call for details. Ads are off by default."><b>টিভি থেকে আয়।</b> ওয়েটিং রুমের টিভি শুধু টোকেন দেখায় না। চাইলে কাছের দোকান বা প্রতিষ্ঠানের বিজ্ঞাপনও চলতে পারে — ওষুধের দোকানের কখনো নয়। বিস্তারিত জানতে ফোন করুন। বিজ্ঞাপন ডিফল্টে বন্ধ।</p>
+    <p data-en="&lt;b&gt;Your waiting-room TV can offer an additional income opportunity.&lt;/b&gt; Patient tokens come first. If your clinic opts in, approved local business advertisements may also run — never for medicine shops. Advertising income depends on paid campaigns and is not guaranteed. Ads are off by default. Contact us for details."><b>ওয়েটিং রুমের টিভি থেকে অতিরিক্ত আয়ের সুযোগ।</b> রোগীর টোকেন সবার আগে। ক্লিনিক চাইলে অনুমোদিত স্থানীয় প্রতিষ্ঠানের বিজ্ঞাপনও চলতে পারে — ওষুধের দোকানের কখনো নয়। আয় বিজ্ঞাপন বিক্রির উপর নির্ভর করে, নিশ্চিত নয়। বিজ্ঞাপন ডিফল্টে বন্ধ। বিস্তারিত জানতে যোগাযোগ করুন।</p>
   </div>
 </section>
 
@@ -975,8 +990,8 @@ footer{background:#edf6f3}
   </div>
   <div class="contact">
     <div class="contact-card">
-      <h3 data-en="Records instead of the খাতা, from tomorrow?">কাল থেকেই খাতার বদলে রেকর্ড?</h3>
-      <p data-en="We do the setup ourselves. We can get your chamber running in any district of West Bengal.">সেটআপ আমরাই করে দেব। পশ্চিমবঙ্গের যেকোনো জেলায় চেম্বার চালু করে দিতে পারি।</p>
+      <h3 data-en="Ready for a simpler clinic day?">ক্লিনিক পরিচালনা আরও সহজ করতে চান?</h3>
+      <p data-en="See ClinicQ in a free demo. Our team will explain the setup and discuss support for your chamber.">বিনামূল্যে ডেমোতে ClinicQ দেখে নিন। আমাদের টিম সেটআপ বুঝিয়ে দেবে এবং আপনার চেম্বারের জন্য সহায়তা নিয়ে কথা বলবে।</p>
       <a class="btn" href="https://wa.me/919647360882?text=Hello%20ClinicQ%2C%20I%20would%20like%20to%20request%20a%20demo." target="_blank" rel="noopener" data-en="Request a Demo on WhatsApp">হোয়াটসঅ্যাপে ডেমো চাই</a>
       <div class="contact-lines">
         <div class="contact-line">
